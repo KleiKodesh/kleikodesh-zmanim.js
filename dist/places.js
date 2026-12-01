@@ -3,7 +3,7 @@ import { parseAtmospheres } from './horizon.js';
 /** Bytes per record in places.bin: lat int32, lng int32 (degrees x 1e5), elevation int16, tz index uint8. */
 export const RECORD_SIZE = 11;
 const SCALE = 1e5;
-let baseUrl = new URL('../assets/', import.meta.url);
+let baseUrl = new URL(/* @vite-ignore */ '../assets/', import.meta.url);
 let loader = async (file) => {
     const response = await fetch(new URL(file, baseUrl));
     if (!response.ok)

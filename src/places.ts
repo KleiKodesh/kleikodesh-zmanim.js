@@ -37,7 +37,7 @@ export interface Place {
 export const RECORD_SIZE = 11
 const SCALE = 1e5
 
-let baseUrl: string | URL = new URL('../assets/', import.meta.url)
+let baseUrl: string | URL = new URL(/* @vite-ignore */ '../assets/', import.meta.url)
 let loader: AssetLoader = async (file) => {
   const response = await fetch(new URL(file, baseUrl))
   if (!response.ok) throw new Error(`kleikodesh-zmanim: cannot load ${file} (${response.status})`)
