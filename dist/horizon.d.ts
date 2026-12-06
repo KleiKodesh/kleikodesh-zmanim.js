@@ -2,7 +2,11 @@ import { type Level } from './atmosphere.js';
 /** Parsed assets/atmosphere.bin: AFGL t, ms, mw, ss, sw, then Bet Dagan month 1..12 x {00, 12 UTC}. */
 export type AtmosphereTable = readonly (readonly Level[])[];
 export declare function parseAtmospheres(buffer: ArrayBuffer): AtmosphereTable;
-/** Inside the region the Bet Dagan soundings represent (Israel and its immediate neighbourhood). */
+/**
+ * Inside the region the Bet Dagan soundings represent (Israel and its immediate neighbourhood).
+ * Modelling choice, no single published value: the box 29-33.6 N, 34-36.2 E is drawn around Israel; no published
+ * representativeness radius for this station was found.
+ */
 export declare const inBetDaganRegion: (lat: number, lng: number) => boolean;
 export interface HorizonAir {
     table?: AtmosphereTable | null;

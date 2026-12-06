@@ -178,13 +178,16 @@ candles30; elsewhere in Israel candles20 (https://he.wikipedia.org/wiki/הדלק
 (https://www.chabad.org/library/article_cdo/aid/529865/jewish/About-Lighting-Times.htm,
 https://oukosher.org/halacha-yomis/light-shabbos-candles-eighteen-minutes-shkia-sunset).
 
-### Kitvei Hakodesh app: default shown lines
+### Default shown lines
 
-The app (`vue-frontend/src/features/hebrew-calendar/zmanimShown.ts`, `DEFAULT_SHOWN`) shows these lines by default,
-then lets a community's primary line replace that group's default line (`presetLines`):
+The library carries the default lines an app shows (`src/shown.ts`, also in the Rust port): `DEFAULT_SHOWN`,
+`presetLines(primary)` (each of a community's primary lines replaces that group's default lines, unless the default
+already shows it), `opinionGroup` / `OPINION_GROUP_LIST`, and `defaultShownZmanim(communityId, placeId)`, which does
+both in one call (no community given: `DEFAULT_COMMUNITY`, Ashkenaz; `null`: the general lines; candle lighting
+follows the place's custom). Taken from the Kitvei Hakodesh app (`vue-frontend/src/features/hebrew-calendar/zmanimShown.ts`):
 
 chatzotNight, alot90, misheyakir, sunriseTerrain (visible sunrise), sofShmaMga90, sofShmaGra, sofTfillaMga90,
-sofTfillaGra, chatzot, minchaGedola30, minchaKetana, plagAlot90Tzeit645, sunset, sunsetElevated (by the place's
+sofTfillaGra, chatzot, minchaGedola30, minchaKetana, plagAlot90Tzeit645, sunsetElevated (by the place's
 height), tzeit18Sun.
 
 Keep these names stable: renaming one silently drops it from the app's default list.

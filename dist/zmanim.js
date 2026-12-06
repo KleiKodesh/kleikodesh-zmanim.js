@@ -18,6 +18,8 @@ export const ZMAN_NAMES = [
     'tzeit40', 'tzeit45', 'tzeit50', 'tzeit13p5z', 'beinHashmashotYereim', 'beinHashmashotRt', 'tzeitRt72', 'tzeitRt72Zmanis', 'tzeitRt16', 'tzeitRt90', 'tzeitRt96', 'tzeit90z',
 ];
 /**
+ * Modelling choice, no single published value: the rounding convention below (round toward the stringent side) is
+ * this library's own presentation rule; no published source fixes it.
  * How each printed minute is rounded, the stringent way: a zman that starts something rounds UP, a deadline
  * rounds DOWN. Dawn and chatzot (day and night) round DOWN (earlier).
  */
@@ -91,10 +93,18 @@ export function terrainAltitude(profile, azimuth) {
 export const NO_TERRAIN = -32768;
 /** The geometric horizon. */
 export const GEOMETRIC_ZENITH = 90;
-/** Solar semidiameter used for sunrise/sunset, degrees (16'). */
+/**
+ * Solar semidiameter used for sunrise/sunset, degrees (16'). The conventional value in the standard rise/set
+ * definition (upper limb: 16' semidiameter + 34' refraction = 50'): Explanatory Supplement to the Astronomical Almanac
+ * (P. K. Seidelmann ed., 1992), chapter 9 (rising and setting); also NREL SPA (Reda & Andreas 2008) appendix A.2,
+ * h'0 = -0.8333 deg. Secondary only for the section number (book not reopened for this check).
+ */
 const SOLAR_RADIUS = 16 / 60;
-/** Mean Earth radius, meters. */
-/** Dip of the horizon with standard terrestrial refraction, arcminutes per sqrt(meter) (Nautical Almanac / Bowditch). */
+/**
+ * Dip of the horizon with standard terrestrial refraction, arcminutes per sqrt(meter): N. Bowditch, The American
+ * Practical Navigator (NGA Pub. 9), dip correction D = 1.76' sqrt(h m); A. T. Young
+ * (https://aty.sdsu.edu/explain/atmos_refr/dip.html) gives 1.75' sqrt(h m) for the same standard case. Reference check only.
+ */
 const DIP_ARCMIN_PER_SQRT_M = 1.76;
 /**
  * What the refraction tracer needs of [place] on [date]; temperature NaN ('standard' or unknown) keeps the profile's own.
@@ -134,6 +144,10 @@ function horizonRefraction(place, date, apparent = 0, hour = -1, standardColumn 
  * Jerusalem observation sites (not Bnei Brak, not any other terrain), so applying it elsewhere in the region is an
  * extrapolation. On by default; turn it off with configure({ empiricalInversionCorrection: false }).
  */
+// Values as stated in Keller & Hall (2022) section 3: night > 13 h, horizon view angle <= 0.01 deg, 15 s.
+// Secondary only: the paper's full text could not be reopened for this provenance check (publisher page not reachable
+// here); its indexed abstract confirms the method and an accuracy of about 15 s for most of the year, not these three
+// thresholds, which are as recorded in this repository when the paper was read.
 const INVERSION_NIGHT_MS = 13 * 3600000;
 const INVERSION_MAX_ALTITUDE = 0.01;
 const INVERSION_ADVANCE_MS = 15000;
@@ -167,7 +181,11 @@ export function horizonZenith(place, date, fromHeight = false, hour = -1) {
 }
 /** Jerusalem latitude for the equinox conversions: Har HaBayit (the Temple Mount, Old City), 31.778 N. */
 export const JERUSALEM_LAT = 31.778;
-/** Visible sea-level sunrise/sunset: the sun's centre 0.833 deg below the geometric horizon (34' refraction + 16' radius). */
+/**
+ * Visible sea-level sunrise/sunset: the sun's centre 0.833 deg below the geometric horizon (34' refraction + 16'
+ * radius): the standard rise/set definition, Explanatory Supplement (1992) chapter 9; verified in Reda & Andreas
+ * (NREL SPA, 2008) appendix A.2, h'0 = -0.8333 deg (the paper was read for src/spa.ts, see PROVENANCE.md).
+ */
 const VISIBLE_HORIZON_DEPRESSION = 34 / 60 + 16 / 60;
 /**
  * The exact degree form of "N minutes before visible sunrise / after visible sunset in Jerusalem at the equinox":
@@ -195,7 +213,14 @@ const ALOT = equinoxDepression(72);
  * Birur Zmanim vol 2 pp.209-239: calendars rightly use 90, MGA hours run dawn to nightfall.
  * Exact by equinoxDepression: 19.798 deg (was the rounded 19.8). */
 const ALOT_90 = equinoxDepression(90);
-/** Misheyakir (earliest tallit and tefillin): Berachot 9b; SA OC 18:3. The angles are accepted estimates (about 50 / 48 / 44 min). */
+/**
+ * Misheyakir (earliest tallit and tefillin): Berachot 9b; SA OC 18:3 - the criterion (recognising an acquaintance).
+ * The angles, secondary only: R. Yaakov Goldstein, "What time in the morning may one begin to don Tefillin"
+ * (shulchanaruchharav.com, 2016), main text and fn. 16 - Diaspora custom 12.9 or 11.5 deg; "11.5 degrees corresponds to
+ * the opinion of 52 minutes from sunrise in Jerusalem"; 11 and 10.2 deg used by others; he cites Kovetz Otzros
+ * Yerushalayim. Reference: Kovetz Otzros Yerushalayim (11.5 deg = 52 min before sunrise in Jerusalem) - NOT VERIFIED,
+ * issue and page not yet located. No posek named for 11 / 10.2; primary text not checked.
+ */
 const MISHEYAKIR = 11.5;
 const MISHEYAKIR_11 = 11;
 const MISHEYAKIR_10_2 = 10.2;
@@ -203,14 +228,19 @@ const MISHEYAKIR_10_2 = 10.2;
  * Stringent (later) misheyakir, 10.5 deg: when one recognises an acquaintance at 4 amot / tells tchelet from lavan
  * (SA OC 18:3, 30:1, 58:1). Published angles span about 10.2-11.5 deg (en.wikipedia.org/wiki/Zmanim); 10.5 waits until
  * it is clearly light enough.
+ * The 10.5 deg line follows the practice of R. Kessler, Kiryat Sefer (source: the maintainer; printed text not
+ * located).
  */
 const MISHEYAKIR_LECHUMRA = 10.5;
-/** Three small stars (about 36 min): Biur Halacha OC 293:2 ("three small stars") - checked in the text; the angle is an estimate. */
+/** Three small stars (about 36 min): Biur Halacha OC 293:2 ("three small stars") - checked in the text. The 8.5 deg
+ * angle is commonly attributed to R. Yechiel Michel Tukachinsky, Bein Hashmashot / Luach Eretz Yisrael introduction - NOT
+ * VERIFIED (attribution as commonly stated; his own text not yet
+ * located - local seforim search for "8.5" with "degrees" gave no match, 2026-11-26). */
 const TZEIT = 8.5;
 /**
  * Three medium stars (an observational estimate), 7.083 deg (7 deg 5 min). Dr. Baruch (Berthold) Cohn's letter in Shu"t
  * Melamed LeHo'il (R. D. Z. Hoffmann) part 1, siman 30: he set the sun 7 deg 5 min below the horizon for three medium
- * stars - checked in the text. Hebcal uses the same angle (end of Tisha B'Av; hebcal.com/home/4463).
+ * stars - checked in the text.
  */
 const TZEIT_7083 = 7.083;
 /**
@@ -225,18 +255,20 @@ const ALOT_12 = 12;
  * By degrees: the depth 13.5 min after sunset in Jerusalem at the equinox, exact by equinoxDepression: 3.701 deg (was 3.7).
  */
 const TZEIT_GEONIM = equinoxDepression(13.5);
-/** Rav Yaakov Moshe Hillel's nightfall for the afternoon zmanim, 3.8 deg. */
+/** Rav Yaakov Moshe Hillel's nightfall for the afternoon zmanim, 3.8 deg. Reference: R. Y. M. Hillel, Vayashev Moshe /
+ * his responsa on zmanim - NOT VERIFIED, page not yet located (attribution as commonly stated). No primary text was checked for this angle
+ * (local seforim search for "3.8" with "degrees" gave no match, 2026-11-26). */
 const TZEIT_HILLEL = 3.8;
 /**
  * Misheyakir 7.65 deg (about 36 min): Igrot Moshe OC 4:6 ("about 35, perhaps 40 minutes before netz") - checked in the text;
- * 12.85 deg (about 57 min): Rav Binyamin Zilber, Birur Halacha OC 18, for a time of need (cited at shulchanaruchharav.com/?p=13111).
+ * 12.85 deg (about 57 min): Rav Binyamin Zilber, Birur Halacha OC 18, for a time of need - not opened (secondary only). Derived: 12.85 deg = the depth about 57 min before sunrise.
  */
 const MISHEYAKIR_7_65 = 7.65;
 const MISHEYAKIR_12_85 = 12.85;
 /**
  * Baal HaTanya (Chabad): netz / shkia amiti at the sun's centre 1.583 deg below the true horizon; dawn 16.9 deg; nightfall 6 deg
- * (chabad.org, "About Our Zmanim Calculations", aid 3209349: netz/shkia amiti at the sun's centre 1.583 deg below the
- * horizon, dawn 16.9 deg, nightfall 6 deg). Note: Shulchan Aruch HaRav OC 261:5 rules like Rabbeinu Tam for the end of Shabbat (4 mil; a mil of 24 min is the
+ * Secondary only: chabad.org, "About Our Zmanim Calculations", aid 3209349 states these angles and cites no primary text;
+ * no primary text stating 16.9 / 6 / 1.583 deg was verified. Note: Shulchan Aruch HaRav OC 261:5 rules like Rabbeinu Tam for the end of Shabbat (4 mil; a mil of 24 min is the
  * main view, 18 min to be strict - OC 459:10) and OC 89:1 puts dawn 4 mil before netz - checked in the text; see tzeitRt96.
  */
 const BAAL_HATANYA_HORIZON = 1.583;
@@ -261,7 +293,7 @@ const BH_YEREIM = -equinoxDepression(-18);
 const TZEIT_18_SUN = equinoxDepression(18);
 const MINUTE_MS = 60000;
 const DAY_MS = 86400000;
-/** SPA A.2 correction step repeats (the paper does 1; 3 converges well under a second). */
+/** SPA A.2 correction step repeats (the paper does 1; 3 converges well under a second). Numerical choice, not a published value. */
 const ITERATIONS = 3;
 export function addDays(d, days) {
     const t = new Date(0);

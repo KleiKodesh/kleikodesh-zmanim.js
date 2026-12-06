@@ -2,18 +2,32 @@
 # 1. generate: builds src/ fresh and writes its output for every place (12 shards, 2 days of each month, a different
 #    year per month), a worldwide coordinate grid (4 shards, -78..78 deg, all longitudes, many years and climates,
 #    with and without the model atmospheres), and search/geo/community data for every place.
+# 0. js-tests: the TypeScript library's own test suite.
 # 2. rust: on Linux, macOS and Windows, runs the unit tests and checks every value against those files: instants to
 #    the millisecond, printed times to the minute (see rust/tests/parity.rs for the exact rule).
 name: rust-parity
 on:
   workflow_dispatch:
   push:
-    paths: [src/**, assets/**, rust/**, package.json, package-lock.json, tsconfig.json, .github/workflows/rust-parity.yml]
+    paths: [src/**, test/**, assets/**, rust/**, package.json, package-lock.json, tsconfig.json, .github/workflows/rust-parity.yml]
   pull_request:
-    paths: [src/**, assets/**, rust/**, package.json, package-lock.json, tsconfig.json, .github/workflows/rust-parity.yml]
+    paths: [src/**, test/**, assets/**, rust/**, package.json, package-lock.json, tsconfig.json, .github/workflows/rust-parity.yml]
 permissions:
   contents: read
 jobs:
+  js-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx tsc -p tsconfig.json --noEmit
+      - run: npx vitest run
+
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 30

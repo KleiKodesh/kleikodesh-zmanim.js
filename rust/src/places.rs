@@ -173,7 +173,7 @@ impl Assets {
             return None;
         }
         let row: Vec<i16> =
-            chunk[o..o + TERRAIN_BINS * 2].chunks_exact(2).map(|b| i16::from_le_bytes([b[0], b[1]])).collect();
+            chunk[o..o + TERRAIN_BINS * 2].as_chunks::<2>().0.iter().map(|b| i16::from_le_bytes(*b)).collect();
         if row.iter().all(|&v| v == NO_TERRAIN) { None } else { Some(row.into()) }
     }
 

@@ -23,6 +23,7 @@ pub mod geo;
 pub mod horizon;
 pub mod places;
 pub mod refraction;
+pub mod shown;
 pub mod spa;
 mod spa_tables;
 pub mod special;
@@ -33,6 +34,9 @@ pub use communities::{Community, ZMAN_GROUPS, ZmanGroup};
 pub use geo::{GEO_RECORD_SIZE, PlaceGeo, PlaceOption, PlaceTree};
 pub use horizon::{AtmosphereTable, Hour};
 pub use places::{AssetLoader, Assets, Lang, Place};
+pub use shown::{
+    CommunityChoice, DEFAULT_COMMUNITY, DEFAULT_SHOWN, is_candle_line, opinion_group, opinion_group_list, preset_lines,
+};
 pub use special::{SpecialKind, SpecialZmanName, special_zman_instants, special_zmanim};
 pub use zmanim::{
     CivilDate, Coordinates, GEOMETRIC_ZENITH, JERUSALEM_LAT, MonthlyTemperatures, NO_TERRAIN, Rounding, TERRAIN_BINS,

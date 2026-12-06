@@ -4,6 +4,8 @@ export declare const ZMAN_NAMES: readonly ["chatzotNight", "alot90", "alot90Chat
 export type ZmanName = typeof ZMAN_NAMES[number];
 export type Rounding = 'up' | 'down' | 'nearest';
 /**
+ * Modelling choice, no single published value: the rounding convention below (round toward the stringent side) is
+ * this library's own presentation rule; no published source fixes it.
  * How each printed minute is rounded, the stringent way: a zman that starts something rounds UP, a deadline
  * rounds DOWN. Dawn and chatzot (day and night) round DOWN (earlier).
  */

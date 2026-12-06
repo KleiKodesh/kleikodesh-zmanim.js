@@ -9,5 +9,5 @@ export declare function refractionArcmin(h: number, pressure: number, temperatur
  * for a horizon dipped by the observer's height): solves h + R(h) = apparent for the true altitude h.
  */
 export declare function horizonRefractionArcmin(pressure: number, temperature: number, apparent?: number): number;
-/** Linear interpolation of 12 monthly means (each at mid-month) to a day of the year; NaN entries are skipped. */
+/** Linear interpolation of 12 monthly means (each at mid-month) to a day of the year; NaN entries are skipped. Numerical choice (mid-month = day 15.5, mean month 30.44 d). */
 export declare function temperatureOn(monthly: readonly number[], month: number, day: number): number;

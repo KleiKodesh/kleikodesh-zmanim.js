@@ -16,4 +16,5 @@ export { Atmosphere, EARTH_RADIUS, levelAt, usStandard1976 } from './atmosphere.
 export { inBetDaganRegion, parseAtmospheres, tracedDipAndRefraction, tracedRefraction } from './horizon.js';
 export { defaultDeltaT, julianDay, spa, spaDay, spaEvent, spaSunTimes, SUNRISE_SUNSET_H0, zenithToH0 } from './spa.js';
 export { defaultCandlesFor, defaultCommunityFor, getCommunity, listCommunities, primaryZmanim, ZMAN_GROUPS } from './communities.js';
+export { DEFAULT_COMMUNITY, DEFAULT_SHOWN, defaultShownZmanim, isCandleLine, OPINION_GROUP_LIST, opinionGroup, presetLines } from './shown.js';
 export { MOLAD_INTERVAL_MS, moladIndexAtOrBefore, moladMs, SPECIAL_KINDS, SPECIAL_ROUNDING, SPECIAL_ZMAN_NAMES, specialZmanim, specialZmanInstants } from './special.js';

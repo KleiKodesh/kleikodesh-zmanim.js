@@ -219,6 +219,27 @@ fn search_geo_and_communities_match_typescript() {
             let got: BTreeMap<String, String> = serde_json::from_value(got).unwrap();
             assert_eq!(got, want, "primary {id}");
         }
+        if let Some(shown) = m.get("shown") {
+            for (name, group) in shown["groups"].as_object().unwrap() {
+                assert_eq!(opinion_group(name), group.as_str().unwrap(), "opinion group {name}");
+            }
+            let defaults: Vec<&str> = DEFAULT_SHOWN.iter().map(|n| n.as_str()).collect();
+            let want: Vec<&str> = shown["defaults"].as_array().unwrap().iter().map(|v| v.as_str().unwrap()).collect();
+            assert_eq!(defaults, want);
+            for s in shown["byCommunity"].as_array().unwrap() {
+                let choice = match &s["community"] {
+                    Value::Null => CommunityChoice::General,
+                    Value::String(c) if c == "*" => CommunityChoice::Default,
+                    Value::String(c) => CommunityChoice::Id(c),
+                    v => panic!("bad community {v}"),
+                };
+                let id = s["id"].as_u64().unwrap() as u32;
+                let got: Vec<&str> =
+                    a.default_shown_zmanim(choice, Some(id)).unwrap().iter().map(|n| n.as_str()).collect();
+                let want: Vec<&str> = s["lines"].as_array().unwrap().iter().map(|v| v.as_str().unwrap()).collect();
+                assert_eq!(got, want, "shown lines for {choice:?} at {id}");
+            }
+        }
         let geo = a.list_place_geo().unwrap();
         for p in m["places"].as_array().unwrap() {
             let id = p["id"].as_u64().unwrap() as u32;

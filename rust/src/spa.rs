@@ -143,7 +143,7 @@ pub struct SpaGeocentric {
 
 /// Eqs 9-10: sum of A*cos(B + C*JME) over one table.
 fn periodic_sum(t: &[f64], jme: f64) -> f64 {
-    t.chunks_exact(3).map(|r| r[0] * (r[1] + r[2] * jme).cos()).sum()
+    t.as_chunks::<3>().0.iter().map(|r| r[0] * (r[1] + r[2] * jme).cos()).sum()
 }
 
 /// Eq 11 (and its B, R forms): (X0 + X1*JME + ...) / 1e8.
@@ -185,7 +185,7 @@ pub fn compute_geocentric(jd: f64, delta_t: f64) -> SpaGeocentric {
     let x4 = 125.04452 - 1934.136261 * jce + 0.0020708 * jce2 + jce3 / 450000.0; // eq 19
     let mut sum_psi = 0.0;
     let mut sum_eps = 0.0;
-    for (y, c) in NUT_Y.chunks_exact(5).zip(NUT_ABCD.chunks_exact(4)) {
+    for (y, c) in NUT_Y.as_chunks::<5>().0.iter().zip(NUT_ABCD.as_chunks::<4>().0) {
         let arg = (x0 * y[0] as f64 + x1 * y[1] as f64 + x2 * y[2] as f64 + x3 * y[3] as f64 + x4 * y[4] as f64) * D2R;
         sum_psi += (c[0] + c[1] * jce) * arg.sin(); // eq 20
         sum_eps += (c[2] + c[3] * jce) * arg.cos(); // eq 21

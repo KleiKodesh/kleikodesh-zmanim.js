@@ -38,6 +38,7 @@ horizon lines need `monthly_temperature_c` (12 values or `MonthlyTemperatures::S
 | `specialZmanim`, `specialZmanInstants` | same, with `SpecialKind` / `SpecialZmanName` enums |
 | `listPlaceGeo`, `placeTree` | `assets.list_place_geo()`, `assets.place_tree(lang)` |
 | `listCommunities`, `primaryZmanim`, ... | `Assets` methods |
+| `DEFAULT_SHOWN`, `presetLines`, `opinionGroup`, `defaultShownZmanim` | `DEFAULT_SHOWN`, `preset_lines`, `opinion_group`, `assets.default_shown_zmanim(CommunityChoice::Default, Some(id))` |
 | `spa`, `spaDay`, `spaEvent`, ... | `kleikodesh_zmanim::spa::*` |
 
 Differences: `place_tree` has no `Intl`, so countries are named by their ISO codes unless you pass a naming

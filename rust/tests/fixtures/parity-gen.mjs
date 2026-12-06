@@ -94,7 +94,11 @@ async function misc(ids, queries) {
     const p = await Z.getPlace(id)
     places.push({ id, country: geo.countryOf(id), city: geo.cityOf(id), candles: await Z.defaultCandlesFor(id), community: await Z.defaultCommunityFor(id), lat: p.lat, lng: p.lng, elevation: p.elevation, tzid: p.tzid, raw: p.rawOffsetMinutes })
   }
-  return { search, nearest, communities: { en: communities, he: await Z.listCommunities('he') }, primary, places }
+  const shown = { groups: Object.fromEntries(Z.ZMAN_NAMES.map((n) => [n, Z.opinionGroup(n)])), defaults: Z.DEFAULT_SHOWN, byCommunity: [] }
+  for (const c of [undefined, null, ...communities.map((x) => x.id)]) {
+    for (const id of ids.filter((_, i) => i % 25 === 0)) shown.byCommunity.push({ community: c === undefined ? '*' : c, id, lines: await Z.defaultShownZmanim(c, id) })
+  }
+  return { search, nearest, communities: { en: communities, he: await Z.listCommunities('he') }, primary, places, shown }
 }
 writeFileSync(OUT, JSON.stringify(ref))
 console.log(MODE, SHARD, (ref.cases?.length ?? 0) + (ref.bareCases?.length ?? 0), 'cases')
