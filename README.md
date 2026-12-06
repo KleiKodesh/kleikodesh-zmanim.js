@@ -178,6 +178,17 @@ candles30; elsewhere in Israel candles20 (https://he.wikipedia.org/wiki/הדלק
 (https://www.chabad.org/library/article_cdo/aid/529865/jewish/About-Lighting-Times.htm,
 https://oukosher.org/halacha-yomis/light-shabbos-candles-eighteen-minutes-shkia-sunset).
 
+### Kitvei Hakodesh app: default shown lines
+
+The app (`vue-frontend/src/features/hebrew-calendar/zmanimShown.ts`, `DEFAULT_SHOWN`) shows these lines by default,
+then lets a community's primary line replace that group's default line (`presetLines`):
+
+chatzotNight, alot90, misheyakir, sunriseTerrain (visible sunrise), sofShmaMga90, sofShmaGra, sofTfillaMga90,
+sofTfillaGra, chatzot, minchaGedola30, minchaKetana, plagAlot90Tzeit645, sunset, sunsetElevated (by the place's
+height), tzeit18Sun.
+
+Keep these names stable: renaming one silently drops it from the app's default list.
+
 ### Sunrise/sunset refraction (ray-traced through a layered model atmosphere)
 
 Every horizon event is the sun's upper limb at an apparent altitude A, with refraction R(A) found by tracing the
