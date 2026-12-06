@@ -1,0 +1,19 @@
+[package]
+name = "kleikodesh-zmanim"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Offline zmanim (NREL SPA, ray-traced horizon refraction) and a compact place list. Rust port of kleikodesh-zmanim. AI-developed; approximate times only, not a halachic source."
+license = "LGPL-2.1-only"
+repository = "https://github.com/KleiKodesh/kleikodesh-zmanim.js"
+readme = "README.md"
+keywords = ["zmanim", "sunrise", "solar-position", "jewish", "calendar"]
+categories = ["science", "date-and-time"]
+exclude = ["tests/fixtures/reference.json"]
+
+[dependencies]
+chrono = "0.4"
+chrono-tz = "0.10"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1"
+unicode-normalization = "0.1"
