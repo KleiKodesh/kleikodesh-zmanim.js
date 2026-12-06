@@ -225,3 +225,27 @@ fn midnight_prints_as_24() {
     let ms = CivilDate::new(2026, 1, 1).utc_midnight_ms() + 22.0 * 3_600_000.0 + 5.0 * 60_000.0;
     assert_eq!(format_time(ms, Rounding::Down, "Asia/Jerusalem").unwrap(), "24:05");
 }
+
+#[cfg(feature = "bundled")]
+#[test]
+fn bundled_assets_are_the_files_on_disk() {
+    let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../assets");
+    let bundled = Assets::bundled();
+    let mut n = 0;
+    for e in std::fs::read_dir(&dir).unwrap() {
+        let p = e.unwrap().path();
+        let name = p.file_name().unwrap().to_str().unwrap();
+        assert_eq!(bundled.read(name).unwrap(), std::fs::read(&p).unwrap(), "{name}");
+        n += 1;
+    }
+    assert!(n >= 40, "only {n} asset files");
+    assert!(bundled.read("nope.bin").is_err());
+    let disk = Assets::from_dir(&dir);
+    let date = CivilDate::new(2026, 12, 6);
+    for id in [1, 42, 1938] {
+        assert_eq!(
+            bundled.zmanim_by_id(id, date, ZmanName::ALL).unwrap(),
+            disk.zmanim_by_id(id, date, ZmanName::ALL).unwrap()
+        );
+    }
+}

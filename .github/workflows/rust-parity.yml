@@ -100,6 +100,15 @@ jobs:
           cargo clippy --all-targets -- -D warnings
       - name: Unit tests and the committed reference
         run: cargo test --release
+      - name: Without the embedded assets (feature bundled off)
+        if: matrix.os == 'ubuntu-latest'
+        run: cargo test --release --no-default-features
+      - name: Packaged crate builds on its own, assets embedded
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          cp -r ../assets assets
+          cargo package --allow-dirty
+          rm -r assets
       - uses: actions/download-artifact@v4
         with:
           pattern: ref-*

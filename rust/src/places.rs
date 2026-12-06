@@ -106,6 +106,24 @@ impl Assets {
         Self::with_loader(Box::new(move |file| std::fs::read(dir.join(file))))
     }
 
+    /// The asset files embedded in the crate (feature `bundled`, on by default): no assets folder needed.
+    /// One shared instance, so each file is parsed once per process.
+    #[cfg(feature = "bundled")]
+    pub fn bundled() -> &'static Assets {
+        static BUNDLED: std::sync::OnceLock<Assets> = std::sync::OnceLock::new();
+        BUNDLED.get_or_init(|| {
+            Self::with_loader(Box::new(|file| {
+                crate::bundled::FILES
+                    .iter()
+                    .find(|(name, _)| *name == file)
+                    .map(|(_, bytes)| bytes.to_vec())
+                    .ok_or_else(|| {
+                        std::io::Error::new(std::io::ErrorKind::NotFound, format!("{file} is not an embedded asset"))
+                    })
+            }))
+        })
+    }
+
     /// Assets read through a loader of your own (network, embedded bytes, ...).
     pub fn with_loader(loader: AssetLoader) -> Self {
         Assets {

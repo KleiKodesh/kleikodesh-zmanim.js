@@ -7,16 +7,24 @@
 //! **WARNING:** developed with AI. All times are approximations only, not a halachic authority. Do not rely
 //! on them for halachic decisions; check a reliable luach and consult a rav. Provided as is, no warranty.
 //!
-//! ```no_run
+//! ```
+//! # #[cfg(feature = "bundled")] {
 //! use kleikodesh_zmanim::{Assets, CivilDate, ZmanName};
-//! let assets = Assets::from_dir("assets");
+//! // The asset files are embedded (feature `bundled`, on by default); Assets::from_dir / with_loader read them
+//! // from elsewhere instead.
+//! let assets = Assets::bundled();
 //! let times = assets.zmanim_by_id(1, CivilDate::new(2026, 12, 6), &[ZmanName::Sunrise, ZmanName::Sunset]).unwrap();
 //! for (name, time) in times {
 //!     println!("{name}: {}", time.unwrap_or_else(|| "--".into()));
 //! }
+//! # }
 //! ```
 
 pub mod atmosphere;
+#[cfg(feature = "bundled")]
+mod bundled {
+    include!(concat!(env!("OUT_DIR"), "/bundled.rs"));
+}
 mod calendar;
 pub mod communities;
 pub mod geo;

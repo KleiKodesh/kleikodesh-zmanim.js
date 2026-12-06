@@ -12,13 +12,18 @@ TypeScript output, to the millisecond and to the printed minute.
 ```rust
 use kleikodesh_zmanim::{Assets, CivilDate, ZmanName};
 
-let assets = Assets::from_dir("assets"); // or Assets::with_loader(Box::new(|file| ...))
+let assets = Assets::bundled();          // the asset files embedded in the crate
 let place = assets.get_place(1)?;        // 1 = Jerusalem
 let times = assets.zmanim(&place, CivilDate::new(2026, 12, 6), &[ZmanName::Sunrise, ZmanName::SofShmaGra])?;
 for (name, time) in times {
     println!("{name}: {}", time.as_deref().unwrap_or("--"));
 }
 ```
+
+The asset files (place list, names, climate, model atmospheres, terrain horizons: about 1.3 MB) are embedded by
+the `bundled` feature, on by default, so nothing needs to ship beside your program. To read them from elsewhere
+instead (newer data, a smaller binary), turn the feature off (`default-features = false`) and use
+`Assets::from_dir(path)` or `Assets::with_loader(..)`.
 
 Bare coordinates work too (`Coordinates::new(lat, lng, tzid)`, then `compute_zmanim` / `zman_instants`); the
 horizon lines need `monthly_temperature_c` (12 values or `MonthlyTemperatures::Standard`).
@@ -27,7 +32,7 @@ horizon lines need `monthly_temperature_c` (12 values or `MonthlyTemperatures::S
 
 | TypeScript | Rust |
 | --- | --- |
-| `configure({ loader, baseUrl })` | `Assets::with_loader(..)` / `Assets::from_dir(..)` (caches live in the `Assets` value) |
+| `configure({ loader, baseUrl })` | `Assets::bundled()` (embedded), or `Assets::with_loader(..)` / `Assets::from_dir(..)` (caches live in the `Assets` value) |
 | `configure({ empiricalInversionCorrection })` | `set_empirical_inversion_correction(bool)` |
 | `zmanim(id \| place, date, which)` (async) | `assets.zmanim_by_id(..)` / `assets.zmanim(&place, ..)` (sync) |
 | `getPlace`, `searchPlaces`, `listPlaces`, `nearestPlaceId`, `placeCount` | `Assets` methods of the same names in snake_case |
@@ -53,3 +58,12 @@ cargo test
 
 `tests/fixtures/reference.json` is the TypeScript library's output, made by `tests/fixtures/reference.mjs`
 (see the usage line at its top). Regenerate it after changing either implementation.
+
+## Packaging
+
+In the repository the build embeds `../assets`. A packaged crate must carry its own copy, in `rust/assets`
+(git-ignored); the build uses that copy when present:
+
+```bash
+cp -r ../assets assets && cargo package && rm -r assets
+```

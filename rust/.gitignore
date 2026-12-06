@@ -1,1 +1,3 @@
 /target
+# copy of ../assets for packaging (scripts in README); the build reads ../assets in the repository
+/assets

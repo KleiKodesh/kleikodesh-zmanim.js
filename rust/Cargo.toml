@@ -10,9 +10,16 @@ readme = "README.md"
 keywords = ["zmanim", "sunrise", "solar-position", "jewish", "calendar"]
 categories = ["science", "date-and-time"]
 exclude = ["tests/fixtures/reference.json"]
+include = ["src/**", "assets/**", "build.rs", "README.md", "Cargo.toml", "Cargo.lock", "rustfmt.toml"]
+build = "build.rs"
 
 [dependencies]
 jiff = "1"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1"
 unicode-normalization = "0.1"
+
+[features]
+default = ["bundled"]
+# Embeds every asset file (about 1.3 MB) so the crate needs no assets folder: Assets::bundled().
+bundled = []
