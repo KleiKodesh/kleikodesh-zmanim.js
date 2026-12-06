@@ -12,9 +12,6 @@ use std::str::FromStr;
 use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, Ordering};
 
-use chrono::{TimeZone, Timelike};
-use chrono_tz::Tz;
-
 use crate::Error;
 use crate::calendar::{DAY_MS, civil_from_days, days_from_civil};
 use crate::horizon::{
@@ -834,8 +831,9 @@ pub fn zman_instants(
 
 /// HH:MM (hours 01-24, as the TypeScript library's `Intl` 'h24' clock) in `time_zone`.
 fn clock(ms: i64, time_zone: &str) -> Result<String, Error> {
-    let tz: Tz = time_zone.parse().map_err(|_| Error::UnknownTimeZone(time_zone.to_string()))?;
-    let t = tz.timestamp_millis_opt(ms).single().ok_or_else(|| Error::UnknownTimeZone(time_zone.to_string()))?;
+    let unknown = || Error::UnknownTimeZone(time_zone.to_string());
+    let tz = jiff::tz::TimeZone::get(time_zone).map_err(|_| unknown())?;
+    let t = jiff::Timestamp::from_millisecond(ms).map_err(|_| unknown())?.to_zoned_datetime(tz);
     let hour = if t.hour() == 0 { 24 } else { t.hour() };
     Ok(format!("{:02}:{:02}", hour, t.minute()))
 }

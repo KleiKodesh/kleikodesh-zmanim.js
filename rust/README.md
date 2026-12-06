@@ -42,7 +42,7 @@ horizon lines need `monthly_temperature_c` (12 values or `MonthlyTemperatures::S
 
 Differences: `place_tree` has no `Intl`, so countries are named by their ISO codes unless you pass a naming
 function (`place_tree_with`), and names are sorted by an accent- and case-insensitive comparison rather than
-`Intl.Collator`. Time zones come from `chrono-tz`.
+`Intl.Collator`. Time zones come from `jiff`: the system's IANA database where there is one (Linux, macOS), else the copy bundled in the binary (Windows). Printed clock times follow whichever tz data release that is, just as the TypeScript library's follow the JavaScript runtime's.
 
 ## Tests
 

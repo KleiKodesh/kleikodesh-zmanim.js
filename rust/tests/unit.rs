@@ -142,7 +142,7 @@ fn molad_matches_published_values() {
     let jmt = 35.2354 * 4.0 * 60_000.0;
     let local = |n: i64| -> String {
         let ms = (molad_ms(n) + jmt).round() as i64;
-        chrono::DateTime::from_timestamp_millis(ms).unwrap().format("%Y-%m-%dT%H:%M:%S%.3fZ").to_string()
+        jiff::Timestamp::from_millisecond(ms).unwrap().strftime("%Y-%m-%dT%H:%M:%S%.3fZ").to_string()
     };
     let utc = |y: i32, m: u32, d: u32| CivilDate::new(y, m, d).utc_midnight_ms();
     // Tishrei 5786: Monday 22 Sep 2025 12:10 and 7 chalakim; Tishrei 5787: Friday 11 Sep 2026 20:59 and 1 chelek.

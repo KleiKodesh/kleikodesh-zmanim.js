@@ -1,0 +1,114 @@
+# Checks that the Rust port (rust/) computes the same results as the TypeScript library (src/).
+# 1. generate: builds src/ fresh and writes its output for every place (12 shards, 2 days of each month, a different
+#    year per month), a worldwide coordinate grid (4 shards, -78..78 deg, all longitudes, many years and climates,
+#    with and without the model atmospheres), and search/geo/community data for every place.
+# 2. rust: on Linux, macOS and Windows, runs the unit tests and checks every value against those files: instants to
+#    the millisecond, printed times to the minute (see rust/tests/parity.rs for the exact rule).
+name: rust-parity
+on:
+  workflow_dispatch:
+  push:
+    paths: [src/**, assets/**, rust/**, package.json, package-lock.json, tsconfig.json, .github/workflows/rust-parity.yml]
+  pull_request:
+    paths: [src/**, assets/**, rust/**, package.json, package-lock.json, tsconfig.json, .github/workflows/rust-parity.yml]
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { mode: month, shard: 0 }
+          - { mode: month, shard: 1 }
+          - { mode: month, shard: 2 }
+          - { mode: month, shard: 3 }
+          - { mode: month, shard: 4 }
+          - { mode: month, shard: 5 }
+          - { mode: month, shard: 6 }
+          - { mode: month, shard: 7 }
+          - { mode: month, shard: 8 }
+          - { mode: month, shard: 9 }
+          - { mode: month, shard: 10 }
+          - { mode: month, shard: 11 }
+          - { mode: grid, shard: 0 }
+          - { mode: grid, shard: 1 }
+          - { mode: grid, shard: 2 }
+          - { mode: grid, shard: 3 }
+          - { mode: misc, shard: 0 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the TypeScript library from src/
+        run: npx tsc -p tsconfig.json --outDir "$RUNNER_TEMP/zdist"
+      - name: Reference ${{ matrix.mode }} ${{ matrix.shard }}
+        env:
+          DIST: ${{ runner.temp }}/zdist
+          MODE: ${{ matrix.mode }}
+          SHARD: ${{ matrix.shard }}
+          OUT: ${{ runner.temp }}/ref-${{ matrix.mode }}-${{ matrix.shard }}.json
+        run: node rust/tests/fixtures/parity-gen.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ref-${{ matrix.mode }}-${{ matrix.shard }}
+          path: ${{ runner.temp }}/ref-${{ matrix.mode }}-${{ matrix.shard }}.json
+          retention-days: 3
+
+  rust:
+    needs: generate
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    defaults:
+      run:
+        working-directory: rust
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: rust
+      - name: Format and lint
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          cargo fmt --check
+          cargo clippy --all-targets -- -D warnings
+      - name: Unit tests and the committed reference
+        run: cargo test --release
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ref-*
+          path: ${{ runner.temp }}/refs
+          merge-multiple: true
+      - name: Parity with the TypeScript library (every place, worldwide grid)
+        shell: bash
+        env:
+          REFERENCE_JSON: ${{ runner.temp }}/refs
+        run: cargo test --release --test parity -- --nocapture 2>&1 | tee "$RUNNER_TEMP/parity.log"; exit "${PIPESTATUS[0]}"
+      - name: Summary
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "### Rust parity on ${{ matrix.os }}"
+            grep -E '^parity:|test result' "$RUNNER_TEMP/parity.log" || echo "no parity log"
+            n=$(grep -c '^clock-only' "$RUNNER_TEMP/parity.log" || true)
+            if [ "${n:-0}" != 0 ]; then
+              echo
+              echo "Clock-only differences (same instant; the two sides' time-zone data releases disagree on an offset):"
+              echo '```'
+              grep '^clock-only' "$RUNNER_TEMP/parity.log" | head -20
+              echo '```'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"

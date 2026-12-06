@@ -374,9 +374,8 @@ pub(crate) fn fold(s: &str) -> String {
     s.nfd().filter(|c| !matches!(*c as u32, 0x300..=0x36f | 0x591..=0x5c7)).collect::<String>().to_lowercase()
 }
 
-impl From<chrono::NaiveDate> for CivilDate {
-    fn from(d: chrono::NaiveDate) -> Self {
-        use chrono::Datelike;
-        CivilDate { year: d.year(), month: d.month(), day: d.day() }
+impl From<jiff::civil::Date> for CivilDate {
+    fn from(d: jiff::civil::Date) -> Self {
+        CivilDate { year: d.year() as i32, month: d.month() as u32, day: d.day() as u32 }
     }
 }
