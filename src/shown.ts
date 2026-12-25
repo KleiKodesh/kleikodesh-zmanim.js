@@ -5,9 +5,9 @@ import { ZMAN_NAMES, type ZmanName } from './zmanim.js'
 
 /** The common default lines (Ashkenaz). Keep these names stable: apps rely on them. */
 export const DEFAULT_SHOWN: readonly ZmanName[] = [
-  'chatzotNight', 'alot90', 'misheyakir', 'sunriseTerrain',
+  'chatzotNight', 'alot90', 'alot', 'misheyakir', 'sunriseTerrain',
   'sofShmaMga90', 'sofShmaGra', 'sofTfillaMga90', 'sofTfillaGra', 'chatzot', 'minchaGedola30',
-  'minchaKetana', 'plagAlot90Tzeit645', 'sunsetElevated', 'tzeit18Sun',
+  'minchaKetana', 'plag', 'sunsetElevated', 'tzeit18Sun',
 ]
 
 /** The community a preset follows when none is chosen. */

@@ -6,11 +6,11 @@ import { useFileAssets } from './helpers'
 const data = JSON.parse(readFileSync(new URL('../data/communities.json', import.meta.url), 'utf8'))
 
 describe('communities', () => {
-  it('every community has names, a source URL, and only known groups and zman names', () => {
+  it('every community has names, a source (URL or book), and only known groups and zman names', () => {
     for (const c of data.communities) {
       expect(c.he && c.en).toBeTruthy()
       expect(c.sources.length).toBeGreaterThan(0)
-      for (const s of c.sources) expect(s).toMatch(/^https:\/\//)
+      for (const s of c.sources) expect(s).toMatch(/^(https:\/\/|Book: )/)
       for (const [g, z] of Object.entries(c.groups)) {
         expect(ZMAN_GROUPS).toContain(g)
         expect(ZMAN_NAMES).toContain(z)
@@ -22,7 +22,7 @@ describe('communities', () => {
     const reads = useFileAssets()
     expect(reads).toEqual([])
     const en = await listCommunities('en')
-    expect(en.map((c) => c.id)).toEqual(['ashkenaz', 'northern', 'mizrach', 'chabad', 'chabadSah', 'jerusalem', 'benIshChai', 'lakewood'])
+    expect(en.map((c) => c.id)).toEqual(['ashkenaz', 'northern', 'mizrach', 'chabad', 'jerusalem', 'benIshChai', 'lakewood'])
     expect((await listCommunities('he'))[0]!.name).toContain('אשכנז')
     expect((await getCommunity('mizrach'))!.groups.sofShma).toBe('sofShmaMga72z')
     expect(await getCommunity('nope')).toBeUndefined()

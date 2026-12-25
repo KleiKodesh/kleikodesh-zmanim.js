@@ -92,7 +92,7 @@ the key words of the statement were found in it. Sefaria could not be reached fr
 | misheyakir60 | 60 min | Rav Henkin, Teshuvot Ivra 3 | not found |
 | misheyakir40 | 40 min | Rav Chaim Kanievsky; Igrot Moshe OC 4:6 | Kanievsky secondary only; Igrot Moshe verified local seforim |
 | Baal HaTanya lines | 16.9 / 6 / 1.583 deg | SA HaRav OC 89:1, 261:5 (time-based only) | angles secondary only (chabad.org 3209349, no primary cited) |
-| Ben Ish Chai lines | dawn to nightfall, nightfall 20 min | Ben Ish Chai year 1, Vayakhel ("a third of an hour") | verified local seforim |
+| Ben Ish Chai lines | dawn (90 min) to nightfall (6.45 deg) | Ben Ish Chai year 1, Vayakhel 8-9 (a third of an hour after the evening call, sunset 7 minutes before it); the 90 is a modelling choice, a reckoning in use | verified local seforim |
 | Harari 25 / 40, Hillel 3.8, Asym | as defined | Hillel 3.8: R. Y. M. Hillel, Vayashev Moshe / responsa on zmanim (NOT VERIFIED, page not located); others none checked (Yisrael Vehazmanim III:22 cited for Asym) | not found (Hillel 3.8: local seforim searched 2026-11-26) |
 | chatzotNight | midnight | Berachot 3b (harp at midnight); SA OC 235:3 | verified local seforim |
 | candles18-40 | fixed minutes | SA OC 261:2, 263 (adding to Shabbat; lighting) - minutes are custom | verified local seforim (principle only) |

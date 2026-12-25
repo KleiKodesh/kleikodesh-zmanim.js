@@ -1601,28 +1601,28 @@ Halfway from dawn (16.05 deg) to fixed chatzot.
 
 ## Latest Shema (Ben Ish Chai)
 
-3 seasonal hours from dawn (72 minutes), the day counted from dawn to nightfall, nightfall being a third of an hour after sunset as in Baghdad.
+3 seasonal hours from dawn (90 minutes, a reckoning in use among those who follow him), the day counted from dawn to nightfall. Nightfall is a third of an hour after the evening call, and sunset 7 minutes before the call; here by 6.45 degrees.
 
 **Sources:**
 
-- Ben Ish Chai, Shana Rishona, Vayakhel (hours from dawn to nightfall; nightfall a third of an hour after sunset) - checked in the text
+- Ben Ish Chai, Shana Rishona, Vayakhel (hours from dawn to nightfall; nightfall a third of an hour after the evening call) - checked in the text
 
 <a id="sofTfillaBenIshChai"></a>
 
 ## Latest Shacharit (Ben Ish Chai)
 
-4 seasonal hours from dawn (72 minutes), the day counted from dawn to nightfall, nightfall being a third of an hour after sunset as in Baghdad.
+4 seasonal hours from dawn (90 minutes, a reckoning in use among those who follow him), the day counted from dawn to nightfall. Nightfall is a third of an hour after the evening call, and sunset 7 minutes before the call; here by 6.45 degrees.
 
 **Sources:**
 
-- Ben Ish Chai, Shana Rishona, Vayakhel (hours from dawn to nightfall; nightfall a third of an hour after sunset) - checked in the text
+- Ben Ish Chai, Shana Rishona, Vayakhel (hours from dawn to nightfall; nightfall a third of an hour after the evening call) - checked in the text
 
 <a id="plagBenIshChai"></a>
 
 ## Plag hamincha (Ben Ish Chai)
 
-10.75 seasonal hours from dawn (72 minutes), the day counted from dawn to nightfall, nightfall being a third of an hour after sunset as in Baghdad.
+10.75 seasonal hours from dawn (90 minutes, a reckoning in use among those who follow him), the day counted from dawn to nightfall. Nightfall is a third of an hour after the evening call, and sunset 7 minutes before the call; here by 6.45 degrees.
 
 **Sources:**
 
-- Ben Ish Chai, Shana Rishona, Vayakhel (hours from dawn to nightfall; nightfall a third of an hour after sunset) - checked in the text
+- Ben Ish Chai, Shana Rishona, Vayakhel (hours from dawn to nightfall; nightfall a third of an hour after the evening call) - checked in the text

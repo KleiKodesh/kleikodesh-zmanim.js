@@ -91,7 +91,7 @@ Also exported: `zmanInstants` (exact instants as BigInt epoch nanoseconds), `for
 | tzeit18Sun | 18 minutes (3/4 mil at 24 min a mil) by the sun's position: the sun 4.657 deg below the true horizon, its depth 18 minutes after sunset in Jerusalem at the equinox (computed with this library's SPA) | up |
 | tzeit645 | Rav Y. M. Tucazinsky's nightfall: the sun 6.45 deg below the true horizon (Birur Halacha, Yoreh De'ah 262) | up |
 | tzeit13p5z | 13.5 seasonal minutes (3/4 mil) after sunset - Rav Ovadia Yosef, Kitzur Yalkut Yosef OC, Hilchot Shabbat (checked in the text) | up |
-| sofShmaBenIshChai / sofTfillaBenIshChai / plagBenIshChai | 3 / 4 / 10.75 seasonal hours of a day from dawn (72 min) to nightfall a third of an hour after sunset - Ben Ish Chai, Shana Rishona, Vayakhel (checked in the text) | down / down / up |
+| sofShmaBenIshChai / sofTfillaBenIshChai / plagBenIshChai | 3 / 4 / 10.75 seasonal hours of a day from dawn (19.798 deg, a reckoning in use) to nightfall (6.45 deg): Ben Ish Chai, Shana Rishona, Vayakhel 8-9 counts from dawn to nightfall, a third of an hour after the evening call, the sunset 7 minutes before it (checked in the text) | down / down / up |
 | alot96 / alot120 | dawn 4 / 5 mil of 24 min before sunrise (96 / 120 fixed minutes) - Shulchan Aruch HaRav OC 89:1 with OC 459:10 (checked in the text); the 120-minute reading per HaMichlol, Alot HaShachar note 3 | down |
 | tzeitRt90 / tzeitRt96 | Rabbeinu Tam: 4 mil of 22.5 / 24 min after sunset (90 / 96 fixed minutes) - Igrot Moshe OC 4:62; Shulchan Aruch HaRav OC 261:5 with OC 459:10 (checked in the text) | up |
 | beinHashmashotYereim | start of bein hashmashot per the Yereim: 3/4 mil (18 min) before sunset, as the sun 2.992 deg above the true horizon (its height 18 minutes before sunset in Jerusalem at the equinox); degree-based method per Rabbi Yedidya Manet, Zmanei HaHalacha Lema'aseh p. 11 | down |
@@ -186,8 +186,8 @@ already shows it), `opinionGroup` / `OPINION_GROUP_LIST`, and `defaultShownZmani
 both in one call (no community given: `DEFAULT_COMMUNITY`, Ashkenaz; `null`: the general lines; candle lighting
 follows the place's custom). Taken from the Kitvei Hakodesh app (`vue-frontend/src/features/hebrew-calendar/zmanimShown.ts`):
 
-chatzotNight, alot90, misheyakir, sunriseTerrain (visible sunrise), sofShmaMga90, sofShmaGra, sofTfillaMga90,
-sofTfillaGra, chatzot, minchaGedola30, minchaKetana, plagAlot90Tzeit645, sunsetElevated (by the place's
+chatzotNight, alot90, alot, misheyakir, sunriseTerrain (visible sunrise), sofShmaMga90, sofShmaGra, sofTfillaMga90,
+sofTfillaGra, chatzot, minchaGedola30, minchaKetana, plag, sunsetElevated (by the place's
 height), tzeit18Sun.
 
 Keep these names stable: renaming one silently drops it from the app's default list.

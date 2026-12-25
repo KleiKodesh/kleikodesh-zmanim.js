@@ -69,7 +69,7 @@ export const HORIZON_ZMANIM: ReadonlySet<ZmanName> = new Set<ZmanName>(['sunrise
   'tzeit13p5', 'tzeit18', 'tzeit20', 'tzeit24', 'tzeit30', 'tzeit40', 'tzeit45', 'tzeit50', 'beinHashmashotRt', 'misheyakir66', 'misheyakir60', 'misheyakir40',
   'sofShmaHarari40', 'sofShmaHarari25', 'sofTfillaHarari40', 'sofTfillaHarari25', 'minchaGedolaHarari40', 'minchaGedolaHarari25',
   'minchaKetanaHarari40', 'minchaKetanaHarari25', 'plagHarari40', 'plagHarari25',
-  'sofShmaBenIshChai', 'sofTfillaBenIshChai', 'plagBenIshChai', 'sofShmaGraFixed', 'sofTfillaGraFixed', 'sofShmaMga72Fixed', 'minchaKetanaFixed', 'plagFixed'])
+  'sofShmaGraFixed', 'sofTfillaGraFixed', 'sofShmaMga72Fixed', 'minchaKetanaFixed', 'plagFixed'])
 
 /** Zmanim that need the place's terrain horizon (Coordinates.terrainHorizon); null without it. */
 export const TERRAIN_ZMANIM: ReadonlySet<ZmanName> = new Set<ZmanName>(['sunriseTerrain', 'sunsetTerrain'])
@@ -490,12 +490,12 @@ class Day {
     return Day.shaahBased(this.gra(-p), this.gra(12 + p), hours)
   }
 
-  /** MGA day by 19.798 deg: from alot90 to the sun 19.798 deg below in the evening. */
   /** Magen Avraham's day from alot (degrees below the horizon) to Rav Tucazinsky's tzeit (6.45 deg). */
   alotToTzeit645(alotDeg: number, hours: number): number {
     return Day.shaahBased(this.rise(GEOMETRIC_ZENITH + alotDeg), this.set(GEOMETRIC_ZENITH + TZEIT_645), hours)
   }
 
+  /** MGA day by 19.798 deg: from alot90 to the sun 19.798 deg below in the evening. */
   mga19(hours: number): number {
     return Day.shaahBased(this.rise(GEOMETRIC_ZENITH + ALOT_90), this.set(GEOMETRIC_ZENITH + ALOT_90), hours)
   }
@@ -685,9 +685,9 @@ export function zmanInstants(place: Coordinates, date: CivilDate, which: readonl
       case 'sofTfillaAsym': ms = asym(4); break
       // Ben Ish Chai (Shana Rishona, Vayakhel): hours counted from dawn to nightfall, nightfall being a third of an
       // hour after sunset (the Baghdad custom he received) - checked in the text. Dawn: 72 minutes (Pesachim 94a).
-      case 'sofShmaBenIshChai': ms = Day.shaahBased(today.rise(G + ALOT), today.sunset() + 20 * MINUTE_MS, 3); break
-      case 'sofTfillaBenIshChai': ms = Day.shaahBased(today.rise(G + ALOT), today.sunset() + 20 * MINUTE_MS, 4); break
-      case 'plagBenIshChai': ms = Day.shaahBased(today.rise(G + ALOT), today.sunset() + 20 * MINUTE_MS, 10.75); break
+      case 'sofShmaBenIshChai': ms = today.alotToTzeit645(ALOT_90, 3); break
+      case 'sofTfillaBenIshChai': ms = today.alotToTzeit645(ALOT_90, 4); break
+      case 'plagBenIshChai': ms = today.alotToTzeit645(ALOT_90, 10.75); break
       case 'plagAsym': ms = asym(10.75); break
       default: throw new Error(`Unknown zman '${String(name)}'`)
     }

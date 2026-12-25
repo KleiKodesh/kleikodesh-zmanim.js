@@ -114,7 +114,7 @@ zman_names! {
     SofShmaHarari25 = "sofShmaHarari25" : Down : true : false,
     SofShmaAsym = "sofShmaAsym" : Down : false : false,
     SofShmaBaalHatanya = "sofShmaBaalHatanya" : Down : false : false,
-    SofShmaBenIshChai = "sofShmaBenIshChai" : Down : true : false,
+    SofShmaBenIshChai = "sofShmaBenIshChai" : Down : false : false,
     SofShmaGra = "sofShmaGra" : Down : true : false,
     SofShmaGraFixed = "sofShmaGraFixed" : Down : true : false,
     SofTfillaMga120 = "sofTfillaMga120" : Down : true : false,
@@ -128,7 +128,7 @@ zman_names! {
     SofTfillaHarari25 = "sofTfillaHarari25" : Down : true : false,
     SofTfillaAsym = "sofTfillaAsym" : Down : false : false,
     SofTfillaBaalHatanya = "sofTfillaBaalHatanya" : Down : false : false,
-    SofTfillaBenIshChai = "sofTfillaBenIshChai" : Down : true : false,
+    SofTfillaBenIshChai = "sofTfillaBenIshChai" : Down : false : false,
     SofTfillaGra = "sofTfillaGra" : Down : true : false,
     SofTfillaGraFixed = "sofTfillaGraFixed" : Down : true : false,
     Chatzot = "chatzot" : Down : false : false,
@@ -154,7 +154,7 @@ zman_names! {
     PlagHarari40 = "plagHarari40" : Up : true : false,
     PlagHarari25 = "plagHarari25" : Up : true : false,
     PlagAsym = "plagAsym" : Up : false : false,
-    PlagBenIshChai = "plagBenIshChai" : Up : true : false,
+    PlagBenIshChai = "plagBenIshChai" : Up : false : false,
     PlagMga = "plagMga" : Up : true : false,
     PlagMga72z = "plagMga72z" : Up : true : false,
     PlagMga19 = "plagMga19" : Up : false : false,
@@ -819,9 +819,9 @@ pub fn zman_instants(
             Z::SofTfillaAsym => asym(4.0),
             // Ben Ish Chai (Shana Rishona, Vayakhel): hours counted from dawn to nightfall, nightfall being a third of an
             // hour after sunset (the Baghdad custom he received) - checked in the text. Dawn: 72 minutes (Pesachim 94a).
-            Z::SofShmaBenIshChai => shaah_based(today.rise(G + ALOT), today.sunset(false) + 20.0 * MINUTE_MS, 3.0),
-            Z::SofTfillaBenIshChai => shaah_based(today.rise(G + ALOT), today.sunset(false) + 20.0 * MINUTE_MS, 4.0),
-            Z::PlagBenIshChai => shaah_based(today.rise(G + ALOT), today.sunset(false) + 20.0 * MINUTE_MS, 10.75),
+            Z::SofShmaBenIshChai => today.alot_to_tzeit645(ALOT_90, 3.0),
+            Z::SofTfillaBenIshChai => today.alot_to_tzeit645(ALOT_90, 4.0),
+            Z::PlagBenIshChai => today.alot_to_tzeit645(ALOT_90, 10.75),
             Z::PlagAsym => asym(10.75),
         };
         out.insert(name, if ms.is_nan() { None } else { Some(ms.floor() as i64) });

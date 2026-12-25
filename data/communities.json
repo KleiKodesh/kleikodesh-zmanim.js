@@ -20,12 +20,13 @@
       "groups": {
         "sofShma": "sofShmaGra",
         "sofTfilla": "sofTfillaGra",
-        "alot": "alot12",
-        "plag": "plagAlot12Tzeit7083",
+        "alot": "alotChatzot",
+        "plag": "plag",
         "tzeit": "tzeit7083"
       },
       "sources": [
-        "https://en.wikipedia.org/wiki/David_Zvi_Hoffmann (author of Shu\"t Melamed LeHo'il; part 1 (OC), siman 30 - letters of Dr. Baruch Cohn: dawn at the sun 12 deg below the horizon, three medium stars at 7 deg 5 min (7.083 deg) below; for northern places where the 16.1 and 19.8 deg lines are not reached in summer - see SOURCES.md)"
+        "https://en.wikipedia.org/wiki/David_Zvi_Hoffmann (author of Shu\"t Melamed LeHo'il; part 1 (OC), siman 30 - letters of Dr. Baruch Cohn: dawn at the sun 12 deg below the horizon, three medium stars at 7 deg 5 min (7.083 deg) below; for northern places where the 16.1 and 19.8 deg lines are not reached in summer - see SOURCES.md)",
+        "Book: Melamed LeHo'il 1:30 - dawn is 4 mil before sunrise by the sun's depth (12 deg is Dr. Cohn's time for the whole east being lit). Siddur of the Alter Rebbe, Sefirat HaOmer: in his northern lands dawn in midsummer is at midnight. Mishnah Berurah 263:19 brings both views of plag; the one here is the Levush and the Gra, 1.25 hours before sunset"
       ]
     },
     {
@@ -35,14 +36,17 @@
       "groups": {
         "sofShma": "sofShmaMga72z",
         "sofTfilla": "sofTfillaMga72z",
-        "plag": "plagMga",
+        "plag": "plag",
         "alot": "alot72z",
         "tzeit": "tzeit13p5z",
-        "tzeitShabbat": "tzeitRt72Zmanis"
+        "tzeitShabbat": "tzeitRt72Zmanis",
+        "candles": "candles20"
       },
       "sources": [
         "https://he.wikipedia.org/wiki/%D7%96%D7%9E%D7%A0%D7%99_%D7%94%D7%99%D7%95%D7%9D_%D7%91%D7%94%D7%9C%D7%9B%D7%94 (section: sha'ah zmanit - counting the day from dawn to nightfall is the custom of Yemenite and all Edot HaMizrach communities)",
-        "https://he.wikipedia.org/wiki/%D7%96%D7%9E%D7%A0%D7%99_%D7%94%D7%99%D7%95%D7%9D_%D7%91%D7%94%D7%9C%D7%9B%D7%94 (also: Kitzur Yalkut Yosef OC - alot 72 seasonal minutes before sunrise (siman 89), Shema strictly per Magen Avraham, nightfall 13.5 seasonal minutes after visible sunset - checked in the text)"
+        "https://he.wikipedia.org/wiki/%D7%96%D7%9E%D7%A0%D7%99_%D7%94%D7%99%D7%95%D7%9D_%D7%91%D7%94%D7%9C%D7%9B%D7%94 (also: Kitzur Yalkut Yosef OC - alot 72 seasonal minutes before sunrise (siman 89), Shema strictly per Magen Avraham, nightfall 13.5 seasonal minutes after visible sunset - checked in the text)",
+        "Book: Kaf HaChaim (Sofer) OC 233:7 - the custom for prayer counts the hours from sunrise until the sun is no longer seen, plag 1.25 such hours before that - checked in the text",
+        "Book: Kitzur Yalkut Yosef OC, end of Shabbat and candle lighting - the custom of Sephardim is to light about 20 minutes before sunset, in Jerusalem too; the end of Shabbat about 20 minutes after sunset, the stringent about half an hour; keeping Rabbeinu Tam (72 seasonal minutes) then is urged as a stringency - checked in the text"
       ]
     },
     {
@@ -62,23 +66,9 @@
       },
       "sources": [
         "https://he.wikipedia.org/wiki/%D7%96%D7%9E%D7%A0%D7%99_%D7%94%D7%99%D7%95%D7%9D_%D7%91%D7%94%D7%9C%D7%9B%D7%94 (section: sha'ah zmanit - Rabbi Shneur Zalman of Liadi ruled by the Gra method)",
-        "https://www.sefaria.org/search?q=Shulchan%20Arukh%20HaRav (OC 261:5 rules like Rabbeinu Tam; OC 459:10 mil of 24 minutes the main view; OC 89:1 dawn 4 mil before netz - checked in the text)",
-        "https://www.chabad.org/library/article_cdo/aid/3209349 (see also, secondary: About Our Zmanim Calculations: netz/shkia amiti 1.583 deg, dawn 16.9 deg, nightfall 6 deg; no primary source given)"
-      ]
-    },
-    {
-      "id": "chabadSah",
-      "he": "חב״ד (שולחן ערוך הרב)",
-      "en": "Chabad (Shulchan Aruch HaRav)",
-      "groups": {
-        "alot": "alot96",
-        "sofShma": "sofShmaGra",
-        "sofTfilla": "sofTfillaGra",
-        "plag": "plag",
-        "tzeitShabbat": "tzeitRt96"
-      },
-      "sources": [
-        "https://www.sefaria.org/search?q=Shulchan%20Arukh%20HaRav (OC 89:1 dawn 4 mil before netz; OC 459:10 a mil of 24 min the main view; OC 261:5 Rabbeinu Tam - checked in the text; Siddur Torah Or: hours like the Gra, per HaMichlol \"Zmanei HaYom BaHalacha\" note 39)"
+        "https://www.sefaria.org/search?q=Shulchan%20Arukh%20HaRav (OC 459:10 mil of 24 minutes the main view; OC 89:1 dawn 4 mil before netz - checked in the text)",
+        "https://www.chabad.org/library/article_cdo/aid/3209349 (see also, secondary: About Our Zmanim Calculations: netz/shkia amiti 1.583 deg, dawn 16.9 deg, nightfall 6 deg; no primary source given)",
+        "Book: Siddur of the Alter Rebbe, Seder Hachnasat Shabbat - true sunset is about 4 minutes after the visible one; nightfall is by the medium stars, about 20 minutes after true sunset at the equinox and most of the winter; not to rely at all on Rabbeinu Tam as a leniency on Friday; a little is added at the end of Shabbat - checked in the text. The app shows Rabbeinu Tam beside the regular time in every preset; for Chabad it is 96 minutes, 4 mil of 24 minutes (Shulchan Aruch HaRav OC 261:5, 459:10)"
       ]
     },
     {
@@ -101,10 +91,11 @@
         "sofShma": "sofShmaBenIshChai",
         "sofTfilla": "sofTfillaBenIshChai",
         "plag": "plagBenIshChai",
-        "tzeit": "tzeit20"
+        "tzeit": "tzeit645"
       },
       "sources": [
-        "https://www.sefaria.org/search?q=Ben%20Ish%20Hai (Ben Ish Chai, Shana Rishona, Vayakhel 4 and 8: hours from dawn to nightfall; Baghdad nightfall a third of an hour after sunset - checked in the text)"
+        "https://www.sefaria.org/search?q=Ben%20Ish%20Hai (Ben Ish Chai, Shana Rishona, Vayakhel 4 and 8: hours from dawn to nightfall; Baghdad nightfall a third of an hour after the evening call - checked in the text)",
+        "Book: Ben Ish Chai, Shana Rishona, Vayakhel 8-9 - plag is 1.25 seasonal hours before nightfall, in a day from dawn to nightfall; nightfall is 20 minutes after the Baghdad evening call, and sunset 7 minutes before that call, so about 27 minutes after sunset - checked in the text. Dawn is taken here as 90 minutes, a reckoning in use among those who follow him; he gives no figure there"
       ]
     },
     {
@@ -141,6 +132,54 @@
     },
     "45": {
       "candles": "candles22"
+    },
+    "64": {
+      "candles": "candles22"
+    },
+    "187": {
+      "candles": "candles30"
+    },
+    "230": {
+      "candles": "candles30"
+    },
+    "259": {
+      "candles": "candles30"
+    },
+    "359": {
+      "candles": "candles30"
+    },
+    "374": {
+      "candles": "candles30"
+    },
+    "375": {
+      "candles": "candles30"
+    },
+    "1808": {
+      "candles": "candles30"
+    },
+    "188": {
+      "candles": "candles40"
+    },
+    "189": {
+      "candles": "candles40"
+    },
+    "190": {
+      "candles": "candles40"
+    },
+    "1804": {
+      "candles": "candles40"
+    },
+    "1805": {
+      "candles": "candles40"
+    },
+    "1806": {
+      "candles": "candles40"
+    },
+    "1807": {
+      "candles": "candles40"
+    },
+    "191": {
+      "candles": "candles40"
     }
   },
   "countries": {
@@ -150,6 +189,7 @@
   "placeSources": [
     "https://he.wikipedia.org/wiki/%D7%94%D7%93%D7%9C%D7%A7%D7%AA_%D7%A0%D7%A8%D7%95%D7%AA_%D7%A9%D7%91%D7%AA (most of Israel about 20 minutes before sunset, Haifa about 30, Jerusalem and Petah Tikva 40)",
     "https://www.chabad.org/library/article_cdo/aid/529865/jewish/About-Lighting-Times.htm (see also, secondary: the most prevalent custom is 18 minutes before sunset)",
-    "https://oukosher.org/halacha-yomis/light-shabbos-candles-eighteen-minutes-shkia-sunset (see also, secondary: the 18-minute custom)"
+    "https://oukosher.org/halacha-yomis/light-shabbos-candles-eighteen-minutes-shkia-sunset (see also, secondary: the 18-minute custom)",
+    "Book: Kaf HaChaim (Sofer) OC 261:23 - lighting a third of an hour before sunset - checked in the text. Towns not named in the links above follow the local custom as printed for each town; no sefer found that records it: Beit Shemesh with its neighbourhoods and Beitar Illit 40 as Jerusalem; Elad, Modiin Illit (Kiryat Sefer), Zichron Yaakov, Rechasim, Karmiel and Beit Shean 30; Bnei Brak and Ashdod 22"
   ]
 }

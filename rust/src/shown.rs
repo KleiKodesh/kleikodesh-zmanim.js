@@ -7,11 +7,12 @@ use crate::places::Assets;
 use crate::zmanim::ZmanName;
 
 /// The common default lines (Ashkenaz). Keep these names stable: apps rely on them.
-pub const DEFAULT_SHOWN: [ZmanName; 14] = {
+pub const DEFAULT_SHOWN: [ZmanName; 15] = {
     use ZmanName as Z;
     [
         Z::ChatzotNight,
         Z::Alot90,
+        Z::Alot,
         Z::Misheyakir,
         Z::SunriseTerrain,
         Z::SofShmaMga90,
@@ -21,7 +22,7 @@ pub const DEFAULT_SHOWN: [ZmanName; 14] = {
         Z::Chatzot,
         Z::MinchaGedola30,
         Z::MinchaKetana,
-        Z::PlagAlot90Tzeit645,
+        Z::Plag,
         Z::SunsetElevated,
         Z::Tzeit18Sun,
     ]
