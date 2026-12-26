@@ -26,6 +26,7 @@
       "sources": [
         "פסחים צד ע״א (מעלות השחר ועד הנץ החמה חמשה מילין, לדברי רבי יוחנן; לרבי יהודה ארבעה מילין)",
         "שו״ע או״ח תנט, ב; משנה ברורה תנט, טו (מיל = 18 דקות; 5 מילין = 90 דקות)",
+        "אגרות משה או״ח ח״ד סי׳ ו (מעלות השחר עד נץ החמה שעה ומחצה, במיל של 22.5 דקות)",
         "ביאור הגר״א או״ח רסא, ב (בשם הרמב״ם ואבן עזרא: שיעור הנשף כ׳ מעלות)",
         "חישוב אסטרונומי: בירושלים בימי השוויון השמש נמצאת 19.8 מעלות מתחת לאופק כ־90 דקות לפני הנץ",
         "בירור זמנים ח״א עמ׳ 66 (90 דקות הן כ־19.75 מעלות)",
@@ -38,6 +39,7 @@
       "sources": [
         "Pesachim 94a (from dawn to sunrise five mil, in Rabbi Yochanan's statement; four mil according to Rabbi Yehuda)",
         "Shulchan Aruch OC 459:2; Mishna Berura 459:15 (a mil = 18 minutes; 5 mil = 90 minutes)",
+        "Igrot Moshe OC 4:6 (an hour and a half from dawn to sunrise, at 22.5 minutes a mil)",
         "Biur HaGra OC 261:2 (citing Rambam and Ibn Ezra: twilight is 20 degrees)",
         "Astronomy: in Jerusalem at the equinox the sun is 19.8 degrees below the horizon about 90 minutes before sunrise",
         "Birur Zmanim vol 1 p.66 (90 min is about 19.75 deg)",
@@ -430,6 +432,7 @@
       "title": "חצות היום",
       "text": "אמצע היום: הרגע שבו השמש בנקודה הגבוהה ביותר שלה, באמצע בין הנץ לשקיעה. עד זמן זה אפשר בדיעבד להתפלל שחרית, ואחריו מתחיל זמן מנחה.",
       "sources": [
+        "פסחים יב ע״ב וברש״י (באמצע הרקיע, בראש כל אדם); פסחים צד ע״א (חצי שש וחצי שבע חמה עומדת בראש כל אדם)",
         "משנה ברכות ד, א (תפילת השחר עד חצות)",
         "שו״ע או״ח פט, א (אחר ד׳ שעות עד חצות, שכר תפילה מיהא איכא)",
         "חישוב אסטרונומי: מעבר השמש במרידיאן (NREL SPA)"
@@ -439,6 +442,7 @@
       "title": "Midday (chatzot)",
       "text": "The middle of the day: the moment the sun is at its highest point, halfway between sunrise and sunset. Until then one may still say the morning prayer after the fact; afterwards the time of Mincha begins.",
       "sources": [
+        "Pesachim 12b with Rashi (the sun in the middle of the sky, above every head); Pesachim 94a",
         "Mishna Berachot 4:1 (the morning prayer until midday)",
         "Shulchan Aruch OC 89:1 (after four hours until midday one still has reward for prayer)",
         "Astronomy: the sun's transit of the meridian (NREL SPA)"
@@ -689,7 +693,8 @@
       "text": "זמן הדלקת נרות שבת, 40 דקות לפני השקיעה. מספר הדקות לפי מנהג הקהילה.",
       "sources": [
         "שו״ע או״ח רסא, ב (מוסיפין מחול על הקודש)",
-        "שו״ע או״ח רסג (הדלקת נר שבת)"
+        "שו״ע או״ח רסג (הדלקת נר שבת)",
+        "קיצור שולחן ערוך ילקוט יוסף או״ח רסג, מז (מביא 40 דקות בירושלים בשם לוח הרב טוקצ׳ינסקי, וחולק)"
       ]
     },
     "en": {
@@ -697,7 +702,8 @@
       "text": "Shabbat candle lighting, 40 minutes before sunset. The number of minutes follows community custom.",
       "sources": [
         "Shulchan Aruch OC 261:2 (adding from the weekday to Shabbat)",
-        "Shulchan Aruch OC 263 (lighting the Shabbat candles)"
+        "Shulchan Aruch OC 263 (lighting the Shabbat candles)",
+        "Kitzur Shulchan Aruch Yalkut Yosef OC 263:47 (brings 40 minutes in Jerusalem from Rabbi Tukachinsky's calendar, and disagrees)"
       ]
     }
   },
@@ -743,7 +749,8 @@
       "text": "זמן הדלקת נרות שבת, 20 דקות לפני השקיעה. מספר הדקות לפי מנהג הקהילה.",
       "sources": [
         "שו״ע או״ח רסא, ב (מוסיפין מחול על הקודש)",
-        "שו״ע או״ח רסג (הדלקת נר שבת)"
+        "שו״ע או״ח רסג (הדלקת נר שבת)",
+        "קיצור שולחן ערוך ילקוט יוסף או״ח רסג, מז (כעשרים דקות קודם השקיעה, מנהג הספרדים גם בירושלים)"
       ]
     },
     "en": {
@@ -751,7 +758,8 @@
       "text": "Shabbat candle lighting, 20 minutes before sunset. The number of minutes follows community custom.",
       "sources": [
         "Shulchan Aruch OC 261:2 (adding from the weekday to Shabbat)",
-        "Shulchan Aruch OC 263 (lighting the Shabbat candles)"
+        "Shulchan Aruch OC 263 (lighting the Shabbat candles)",
+        "Kitzur Shulchan Aruch Yalkut Yosef OC 263:47 (about 20 minutes before sunset, the Sephardi custom in Jerusalem too)"
       ]
     }
   },
@@ -800,6 +808,7 @@
       "title": "צאת הכוכבים לרבינו תם (72 דקות זמניות)",
       "text": "אותן 72 דקות כדקות זמניות: השקיעה ועוד עשירית היום מהנץ עד השקיעה.",
       "sources": [
+        "קיצור שולחן ערוך ילקוט יוסף או״ח רצג, ב (לשיטת רבינו תם 72 דקות בשעות זמניות)",
         "תוספות שבת לה ע״א",
         "שו״ע או״ח רסא, ב וברמ״א"
       ]
@@ -808,6 +817,7 @@
       "title": "Nightfall of Rabbeinu Tam (72 seasonal minutes)",
       "text": "The same 72 minutes as seasonal minutes: sunset plus a tenth of the day from sunrise to sunset.",
       "sources": [
+        "Kitzur Shulchan Aruch Yalkut Yosef OC 293:2 (Rabbeinu Tam: 72 minutes in seasonal hours)",
         "Tosafot Shabbat 35a",
         "Shulchan Aruch OC 261:2 with Rema"
       ]
@@ -840,6 +850,7 @@
       "sources": [
         "שבת לה ע״א, תוספות ד״ה תרי",
         "שו״ע או״ח רסא, ב",
+        "אגרות משה או״ח ח״ד סי׳ ו (מיל כ״ב וחצי מינוט)",
         "אגרות משה או״ח ד, סב",
         "בירור זמנים ח״ב עמ׳ 33-35 (מיל 18 (גר״א), 22.5 (רוב הראשונים), 24 (רמב״ם))",
         "בין השמשות (ר׳ י״מ טוקצינסקי) עמ׳ 18-19 (שלוש שיטות בשיעור מיל: 18, 22.5, 24)"
@@ -851,6 +862,7 @@
       "sources": [
         "Tosafot Shabbat 35a",
         "Shulchan Aruch OC 261:2",
+        "Igrot Moshe OC 4:6 (a mil of 22.5 minutes)",
         "Igrot Moshe OC 4:62",
         "Birur Zmanim vol 2 p.33-35 (mil of 18 (Gra), 22.5 (most Rishonim), 24 (Rambam))",
         "Bein Hashmashot (R. Y. M. Tukachinsky) p.18-19 (three views of a mil: 18, 22.5, 24 min)"
@@ -1340,6 +1352,7 @@
       "title": "עלות השחר (72 דקות זמניות)",
       "text": "עלות השחר ארבעה מילין לפני הזריחה, בדקות זמניות: עשירית היום (מהזריחה עד השקיעה) לפני הזריחה.",
       "sources": [
+        "ילקוט יוסף או״ח פט, יב (תמיד 72 דקות זמניות קודם הנץ)",
         "פסחים צד ע״א (לרבי יהודה ארבעה מילין)",
         "שו״ע או״ח תנט, ב; משנה ברורה תנט, טו (מיל = 18 דקות)",
         "שו״ע או״ח נח, א (שעות זמניות: חלק משנים עשר ביום, לפי אורך היום); כאן גם דקות עלות השחר נמדדות כך"
@@ -1349,6 +1362,7 @@
       "title": "Dawn (72 seasonal minutes)",
       "text": "Dawn four mil before sunrise, counted in seasonal minutes: a tenth of the sunrise-to-sunset day before sunrise.",
       "sources": [
+        "Yalkut Yosef OC 89:12 (always 72 seasonal minutes before sunrise)",
         "Pesachim 94a (four mil according to Rabbi Yehuda)",
         "Shulchan Aruch OC 459:2; Mishna Berura 459:15 (a mil = 18 minutes)",
         "Shulchan Aruch OC 58:1 (hours of the day are a twelfth of the day, longer or shorter by season); here the minutes of dawn are counted the same way"
@@ -1532,7 +1546,7 @@
       "title": "צאת הכוכבים (20 דקות)",
       "text": "20 דקות קבועות אחרי השקיעה: מרווח שנוהגים בו בקהילות שונות למוצאי שבת ולסוף תענית.",
       "sources": [
-        "מנהג קהילות (מרווח קבוע אחרי השקיעה; אין מקור יחיד מפורסם)",
+        "קיצור שולחן ערוך ילקוט יוסף או״ח רצג, ב (צאת השבת כעשרים דקות אחר השקיעה)",
         "שבת לד ע״ב (בין השמשות שלשה חלקי מיל, רבה בשם שמואל)"
       ]
     },
@@ -1540,7 +1554,7 @@
       "title": "Nightfall (20 minutes)",
       "text": "20 fixed minutes after sunset: a margin kept by some communities for the end of Shabbat and fast days.",
       "sources": [
-        "Community custom (a fixed margin after sunset; no single published source)",
+        "Kitzur Shulchan Aruch Yalkut Yosef OC 293:2 (Shabbat ends about 20 minutes after sunset)",
         "Shabbat 34b (twilight is three quarters of a mil, Rabba in the name of Shmuel)"
       ]
     }
@@ -1588,7 +1602,7 @@
       "title": "צאת הכוכבים (30 דקות)",
       "text": "30 דקות קבועות אחרי השקיעה: מרווח שנוהגים בו בקהילות שונות למוצאי שבת ולסוף תענית.",
       "sources": [
-        "מנהג קהילות (מרווח קבוע אחרי השקיעה; אין מקור יחיד מפורסם)",
+        "קיצור שולחן ערוך ילקוט יוסף או״ח רצג, ב (המחמירים מוסיפים עד כחצי שעה אחר השקיעה)",
         "שבת לד ע״ב (בין השמשות שלשה חלקי מיל, רבה בשם שמואל)"
       ]
     },
@@ -1596,7 +1610,7 @@
       "title": "Nightfall (30 minutes)",
       "text": "30 fixed minutes after sunset: a margin kept by some communities for the end of Shabbat and fast days.",
       "sources": [
-        "Community custom (a fixed margin after sunset; no single published source)",
+        "Kitzur Shulchan Aruch Yalkut Yosef OC 293:2 (the stringent add until about half an hour after sunset)",
         "Shabbat 34b (twilight is three quarters of a mil, Rabba in the name of Shmuel)"
       ]
     }
@@ -1606,6 +1620,7 @@
       "title": "צאת הכוכבים (40 דקות)",
       "text": "40 דקות קבועות אחרי השקיעה: מרווח שנוהגים בו בקהילות שונות למוצאי שבת ולסוף תענית.",
       "sources": [
+        "מועדים וזמנים ח״ד (החזון איש דקדק להמתין ארבעים מינוט אחר השקיעה)",
         "מנהג קהילות (מרווח קבוע אחרי השקיעה; אין מקור יחיד מפורסם)",
         "שבת לד ע״ב (בין השמשות שלשה חלקי מיל, רבה בשם שמואל)",
         "בירור זמנים ח״ב עמ׳ 18 (החזון איש: מוצאי יוה״כ 40 דקות, מוצ״ש 45, ברית 35)"
@@ -1615,6 +1630,7 @@
       "title": "Nightfall (40 minutes)",
       "text": "40 fixed minutes after sunset: a margin kept by some communities for the end of Shabbat and fast days.",
       "sources": [
+        "Moadim U'Zmanim vol. 4 (the Chazon Ish took care to wait 40 minutes after sunset)",
         "Community custom (a fixed margin after sunset; no single published source)",
         "Shabbat 34b (twilight is three quarters of a mil, Rabba in the name of Shmuel)",
         "Birur Zmanim vol 2 p.18 (Chazon Ish: Yom Kippur ends 40 min, Shabbat 45, a brit 35)"
@@ -1663,7 +1679,7 @@
       "title": "צאת הכוכבים (13.5 דקות זמניות)",
       "text": "שלשה רבעי מיל אחרי השקיעה בדקות זמניות, כפסק הרב עובדיה יוסף.",
       "sources": [
-        "קיצור שולחן ערוך ילקוט יוסף או״ח, הלכות שבת (צאת הכוכבים 13.5 דקות זמניות אחרי השקיעה הנראית)",
+        "קיצור שולחן ערוך ילקוט יוסף או״ח רצג, ב (13.5 דקות בשעות זמניות)",
         "שבת לד ע״ב"
       ]
     },
@@ -1671,7 +1687,7 @@
       "title": "Nightfall (13.5 seasonal minutes)",
       "text": "Three quarters of a mil after sunset in seasonal minutes, as ruled by Rav Ovadia Yosef.",
       "sources": [
-        "Kitzur Yalkut Yosef OC, Hilchot Shabbat (nightfall 13.5 seasonal minutes after the visible sunset)",
+        "Kitzur Shulchan Aruch Yalkut Yosef OC 293:2 (13.5 minutes in seasonal hours)",
         "Shabbat 34b"
       ]
     }
@@ -1681,7 +1697,7 @@
       "title": "תחילת בין השמשות (יראים)",
       "text": "לדעת היראים בין השמשות מתחיל שלשה רבעי מיל (18 דקות, במיל של 24 דקות) לפני השקיעה, ונמדד כאן לפי מצב השמש: גובהה מעל האופק 18 דקות לפני השקיעה בירושלים בימי השוויון.",
       "sources": [
-        "ספר יראים (רבי אליעזר ממיץ), בין השמשות שלשה רבעי מיל לפני השקיעה",
+        "ספר יראים סי׳ רעד (בין השמשות קודם שקיעת החמה); ביאור הלכה רסא, ב (ג׳ רבעי מיל קודם התחלת השקיעה)",
         "שבת לד ע״ב (בין השמשות שלשה חלקי מיל)",
         "בין השמשות (ר׳ י״מ טוקצינסקי) עמ׳ 33 (לדעת היראים בין השמשות לפני השקיעה)",
         "בירור זמנים ח״ב עמ׳ 228-231 (שיטת היראים, ומחמירים כמותה)"
@@ -1691,9 +1707,8 @@
       "title": "Start of bein hashmashot (Yereim)",
       "text": "By the Yereim, bein hashmashot begins three quarters of a mil (18 minutes, at 24 minutes a mil) before sunset; measured here by the sun's position: its height above the horizon 18 minutes before sunset in Jerusalem at the equinox.",
       "sources": [
-        "Sefer Yereim (Rabbi Eliezer of Metz): bein hashmashot is the 3/4 mil before sunset",
+        "Sefer Yereim 274 (bein hashmashot is before sunset); Biur Halacha 261:2 (three quarters of a mil before sunset begins)",
         "Shabbat 34b (bein hashmashot is three quarters of a mil)",
-        ", Zmanei HaHalacha Lema'aseh p. 11 (the degree-based Yereim calculation)",
         "Bein Hashmashot (R. Y. M. Tukachinsky) p.33 (Yereim: bein hashmashot is before sunset)",
         "Birur Zmanim vol 2 pp.228-231 (the Yereim view and those strict for it)"
       ]
@@ -2010,18 +2025,16 @@
   "misheyakir7p65": {
     "he": {
       "title": "משיכיר (7.65 מעלות)",
-      "text": "השמש 7.65 מעלות מתחת לאופק האמיתי: זמן משיכיר מקל, לשעת הדחק.",
+      "text": "השמש 7.65 מעלות מתחת לאופק האמיתי: כ־36 דקות לפני הנץ בניו יורק בימי השוויון, וכ־32 דקות בירושלים. לפי שיעור 35 עד 40 דקות שבאגרות משה.",
       "sources": [
-        "מגן אברהם נח, א (היום נמנה מעלות השחר עד צאת הכוכבים)"
+        "אגרות משה או״ח ח״ד סי׳ ו (ערך ל״ה ואולי ארבעים מינוטן קודם נץ החמה)"
       ]
     },
     "en": {
       "title": "Misheyakir (7.65 deg)",
-      "text": "The sun 7.65 deg below the true horizon: a lenient misheyakir, for a time of need.",
+      "text": "The sun 7.65 deg below the true horizon: about 36 minutes before sunrise in New York at the equinox, about 32 in Jerusalem. After the 35 to 40 minutes of Igrot Moshe.",
       "sources": [
-        "Igrot Moshe",
-        ", Zmanei Yisrael p. 117",
-        "Lakewood custom"
+        "Igrot Moshe OC 4:6 (about 35, perhaps 40 minutes before sunrise)"
       ]
     }
   },
@@ -2030,7 +2043,7 @@
       "title": "משיכיר (12.85 מעלות)",
       "text": "השמש 12.85 מעלות מתחת לאופק האמיתי: זמן משיכיר לשעת הדחק.",
       "sources": [
-        "מגן אברהם נח, א (היום נמנה מעלות השחר עד צאת הכוכבים)"
+        "בירור הלכה או״ח סי׳ יח (לא נבדק במקור)"
       ]
     },
     "en": {
@@ -2463,14 +2476,14 @@
       "title": "פלג המנחה - מעלות השחר עד צאת הכוכבים של הגאונים (לחומרא)",
       "text": "שעה ורביע זמנית לפני צאת הכוכבים של הגאונים (3.7 מעלות), ביום מעלות השחר (16.05 מעלות) עד צאת הכוכבים של הגאונים. לחומרא.",
       "sources": [
-        "בן איש חי שנה א ויקהל ח; אור לציון ח\"ב עמוד 147; מאמר מרדכי ח\"ד סימן יב (אור לציון ומאמר מרדכי: לא נבדק במקור)"
+        "בן איש חי שנה א ויקהל ח; אור לציון ח״ב פרק טו, הערה ו (שעה ורבע קודם צאת הכוכבים); מאמר מרדכי ח״ד סימן יב (לא נבדק במקור)"
       ]
     },
     "en": {
       "title": "Plag hamincha - from dawn to the Geonim's nightfall (stringent)",
       "text": "1.25 temporal hours before the Geonim's nightfall (3.7 deg), in a day from dawn at 16.05 deg to that nightfall: the 10.75th hour of that day, a stringency.",
       "sources": [
-        "Ben Ish Chai year 1, Vayakhel (plag and dawn discussed there - located in the text; the day ending at the Geonim's nightfall not confirmed); Or LeTzion vol. 2 p.147; Ma'amar Mordechai vol. 4 siman 12 - not opened"
+        "Ben Ish Chai year 1, Vayakhel 8; Or LeTzion vol. 2 ch. 15 note 6 (an hour and a quarter before nightfall); Ma'amar Mordechai vol. 4 siman 12 (not opened)"
       ]
     }
   },
@@ -2479,7 +2492,7 @@
       "title": "חצות קבוע (12:00 זמן מקומי)",
       "text": "12:00 בזמן השמש הממוצע של המקום (קו האורך חלקי 15 שעות מ-UTC), בלי תיקון משוואת הזמן.",
       "sources": [
-        "מגן אברהם נח, א (היום נמנה מעלות השחר עד צאת הכוכבים)"
+        "ערוך השולחן או״ח רלג, יד (חצות היום תמיד שוה בקיץ ובחורף, כשיכה המורה שעות י״ב)"
       ]
     },
     "en": {
@@ -2495,7 +2508,7 @@
       "title": "סוף זמן קריאת שמע - הגר\"א, חצות קבוע",
       "text": "מחצית הזמן מהנץ עד חצות הקבוע (12:00 זמן מקומי) - שיטת ערוך השולחן.",
       "sources": [
-        "מגן אברהם נח, א (היום נמנה מעלות השחר עד צאת הכוכבים)"
+        "ערוך השולחן או״ח רלג, יד (חצות היום תמיד שוה בקיץ ובחורף, כשיכה המורה שעות י״ב)"
       ]
     },
     "en": {
@@ -2511,7 +2524,7 @@
       "title": "סוף זמן תפילה - הגר\"א, חצות קבוע",
       "text": "שני שלישים מהזמן שבין הנץ לחצות הקבוע - שיטת ערוך השולחן.",
       "sources": [
-        "מגן אברהם נח, א (היום נמנה מעלות השחר עד צאת הכוכבים)"
+        "ערוך השולחן או״ח רלג, יד (חצות היום תמיד שוה בקיץ ובחורף, כשיכה המורה שעות י״ב)"
       ]
     },
     "en": {
@@ -2527,6 +2540,7 @@
       "title": "סוף זמן קריאת שמע - מגן אברהם 72, חצות קבוע",
       "text": "מחצית הזמן מעלות השחר (72 דקות לפני הנץ) עד חצות הקבוע.",
       "sources": [
+        "ערוך השולחן או״ח רלג, יד (חצות היום תמיד שוה בקיץ ובחורף, כשיכה המורה שעות י״ב)",
         "מגן אברהם נח, א (היום נמנה מעלות השחר עד צאת הכוכבים)"
       ]
     },
@@ -2543,6 +2557,7 @@
       "title": "סוף זמן קריאת שמע - מגן אברהם 16.05, חצות קבוע",
       "text": "מחצית הזמן מעלות השחר (16.05 מעלות) עד חצות הקבוע.",
       "sources": [
+        "ערוך השולחן או״ח רלג, יד (חצות היום תמיד שוה בקיץ ובחורף, כשיכה המורה שעות י״ב)",
         "מגן אברהם נח, א (היום נמנה מעלות השחר עד צאת הכוכבים)"
       ]
     },
@@ -2559,7 +2574,7 @@
       "title": "מנחה גדולה - חצות קבוע",
       "text": "30 דקות אחרי חצות הקבוע (12:00 זמן מקומי).",
       "sources": [
-        "מגן אברהם נח, א (היום נמנה מעלות השחר עד צאת הכוכבים)"
+        "ערוך השולחן או״ח רלג, יד (חצות היום תמיד שוה בקיץ ובחורף, כשיכה המורה שעות י״ב)"
       ]
     },
     "en": {
@@ -2575,7 +2590,7 @@
       "title": "מנחה קטנה - חצות קבוע",
       "text": "3.5 שעות אחרי חצות הקבוע, כששעה היא שישית הזמן מחצות הקבוע עד השקיעה.",
       "sources": [
-        "מגן אברהם נח, א (היום נמנה מעלות השחר עד צאת הכוכבים)"
+        "ערוך השולחן או״ח רלג, יד (חצות היום תמיד שוה בקיץ ובחורף, כשיכה המורה שעות י״ב)"
       ]
     },
     "en": {
@@ -2591,7 +2606,7 @@
       "title": "פלג המנחה - חצות קבוע",
       "text": "4.75 שעות אחרי חצות הקבוע, כששעה היא שישית הזמן מחצות הקבוע עד השקיעה.",
       "sources": [
-        "מגן אברהם נח, א (היום נמנה מעלות השחר עד צאת הכוכבים)"
+        "ערוך השולחן או״ח רלג, יד (חצות היום תמיד שוה בקיץ ובחורף, כשיכה המורה שעות י״ב)"
       ]
     },
     "en": {

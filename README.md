@@ -94,12 +94,12 @@ Also exported: `zmanInstants` (exact instants as BigInt epoch nanoseconds), `for
 | sofShmaBenIshChai / sofTfillaBenIshChai / plagBenIshChai | 3 / 4 / 10.75 seasonal hours of a day from dawn (19.798 deg, a reckoning in use) to nightfall (6.45 deg): Ben Ish Chai, Shana Rishona, Vayakhel 8-9 counts from dawn to nightfall, a third of an hour after the evening call, the sunset 7 minutes before it (checked in the text) | down / down / up |
 | alot96 / alot120 | dawn 4 / 5 mil of 24 min before sunrise (96 / 120 fixed minutes) - Shulchan Aruch HaRav OC 89:1 with OC 459:10 (checked in the text); the 120-minute reading per HaMichlol, Alot HaShachar note 3 | down |
 | tzeitRt90 / tzeitRt96 | Rabbeinu Tam: 4 mil of 22.5 / 24 min after sunset (90 / 96 fixed minutes) - Igrot Moshe OC 4:62; Shulchan Aruch HaRav OC 261:5 with OC 459:10 (checked in the text) | up |
-| beinHashmashotYereim | start of bein hashmashot per the Yereim: 3/4 mil (18 min) before sunset, as the sun 2.992 deg above the true horizon (its height 18 minutes before sunset in Jerusalem at the equinox); degree-based method per Rabbi Yedidya Manet, Zmanei HaHalacha Lema'aseh p. 11 | down |
+| beinHashmashotYereim | start of bein hashmashot per the Yereim (siman 274; Biur Halacha 261:2): 3/4 mil (18 min) before sunset, as the sun 2.992 deg above the true horizon (its height 18 minutes before sunset in Jerusalem at the equinox); degree-based method per Rabbi Yedidya Manet, Zmanei HaHalacha Lema'aseh p. 11 | down |
 | plagAlot90Tzeit645 / plagAlot72Tzeit645 | plag (10.75 seasonal hours) of a day from dawn (19.798 / 16.05 deg) to tzeit645 - the Magen Avraham's day from dawn to nightfall (Magen Avraham 58:1; SA OC 233:1) | up |
-| tzeit20 / tzeit24 / tzeit30 / tzeit40 / tzeit50 | 20 / 24 / 30 / 40 / 50 fixed minutes after sunset, by community custom (50: Rav Moshe Feinstein, Igrot Moshe OC 4:62) | up |
+| tzeit20 / tzeit24 / tzeit30 / tzeit40 / tzeit50 | 20 / 24 / 30 / 40 / 50 fixed minutes after sunset, by community custom (20, and until about 30 for the stringent: Kitzur Shulchan Aruch Yalkut Yosef OC 293:2; 50: Rav Moshe Feinstein, Igrot Moshe OC 4:62) | up |
 | tzeit45 | 45 fixed minutes after sunset - the Chazon Ish's end of Shabbat, which already includes Rabbeinu Tam (Birur Zmanim vol 2 p.18) | up |
 | beinHashmashotRt | start of twilight per Rabbeinu Tam: sunset + 58.5 min (3.25 mil of 18 min; Tosafot Shabbat 35a, Pesachim 94a; SA OC 261:2). Twilight ends at tzeitRt72; by the Geonim it is sunset..tzeitGeonim | down |
-| misheyakir7p65 / misheyakir12p85 | sun 7.65 deg below (Igrot Moshe; Rav Yaakov Kamenetsky, Zmanei Yisrael p. 117; Lakewood custom) / 12.85 deg below (Birur Halacha OC 18, time of need), morning | up |
+| misheyakir7p65 / misheyakir12p85 | sun 7.65 deg below (Igrot Moshe OC 4:6: about 35, perhaps 40 minutes before sunrise; Rav Yaakov Kamenetsky, Zmanei Yisrael p. 117; Lakewood custom) / 12.85 deg below (Birur Halacha OC 18, time of need), morning | up |
 | misheyakir66 / misheyakir60 / misheyakir40 | 66 / 60 / 40 fixed minutes before sunrise - Pri Megadim, Eshel Avraham 58:2 (6 min after a 72-min dawn) / Rav Henkin (Teshuvot Ivra 3, not opened) / Rav Chaim Kanievsky; per OU Kosher Halacha Yomis, outorah.org/p/78963 | up |
 | alotBaalHatanya / tzeitBaalHatanya | Baal HaTanya: sun 16.9 deg below, morning / 6 deg below, evening (Shulchan Aruch HaRav; angles secondary only - see also chabad.org 3209349) | down / up |
 | sunriseBaalHatanya / sunsetBaalHatanya | Baal HaTanya's netz / shkia amiti: the sun's centre 1.583 deg below the true horizon (a few minutes before sea-level sunrise / after sea-level sunset) | up / down |
@@ -171,7 +171,7 @@ verifiable custom; other groups keep the app's default. Candle lighting falls ba
 | ashkenaz | sofShmaGra, sofTfillaGra, plag | https://he.wikipedia.org/wiki/זמני_היום_בהלכה (sha'ah zmanit: Gra method, custom of many Ashkenazim) |
 | mizrach | sofShmaMga, sofTfillaMga, plagMga | same page (dawn to nightfall: custom of Yemenite and Edot HaMizrach communities) |
 | chabad | sofShmaGra, sofTfillaGra, plag | same page (Rabbi Shneur Zalman of Liadi ruled by the Gra method) |
-| jerusalem | candles40 | https://he.wikipedia.org/wiki/הדלקת_נרות_שבת ; https://en.wikipedia.org/wiki/Shabbat_candles |
+| jerusalem | candles40 | Kitzur Shulchan Aruch Yalkut Yosef OC 263:47 (brings it from Rabbi Tukachinsky's calendar, and disagrees); https://he.wikipedia.org/wiki/הדלקת_נרות_שבת ; https://en.wikipedia.org/wiki/Shabbat_candles |
 
 Place defaults: Jerusalem (and its neighbourhoods) community `jerusalem`, candles40; Petah Tikva candles40; Haifa
 candles30; elsewhere in Israel candles20 (https://he.wikipedia.org/wiki/הדלקת_נרות_שבת); outside Israel candles18

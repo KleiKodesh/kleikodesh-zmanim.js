@@ -48,7 +48,7 @@ these books do not support those attributions.
 
 | Line | Source (secondary, not checked in the text) | What it supports |
 |---|---|---|
-| plagAlotTzeitGeonim | Ben Ish Chai year 1, Vayakhel (plag and dawn discussed - located in the text); Or LeTzion vol. 2 p.147; Ma'amar Mordechai vol. 4 siman 12 (not opened) | hours counted from dawn, the day ending at the Geonim's 13.5-minute nightfall; plag at its 10.75th hour as a stringency. Not confirmed in a primary text |
+| plagAlotTzeitGeonim | Ben Ish Chai year 1, Vayakhel (plag and dawn discussed - located in the text); Or LeTzion vol. 2 ch. 15 note 6 (plag 1.25 hours before nightfall, read in the text); Ma'amar Mordechai vol. 4 siman 12 (not opened) | hours counted from dawn, the day ending at the Geonim's 13.5-minute nightfall; plag at its 10.75th hour as a stringency. Not confirmed in a primary text |
 
 Dr. Cohn's letter in Melamed LeHo'il is signed from Rawitsch; he later worked at the Strasbourg observatory, where his
 1899 tables ("Tabellen enthaltend die Zeitangaben fuer den Beginn der Nacht und des Tages") appeared. The siman does not
@@ -80,13 +80,14 @@ the key words of the statement were found in it. Sefaria could not be reached fr
 | tzeit7083, alot12 | 7 deg 5 min / 12 deg | Melamed LeHo'il 1:30 (Dr. B. Cohn's letters) | verified local seforim |
 | tzeit645 | 6.45 deg | Bein Hashmashot (Tukachinsky) pp.50, 67, 72 (25 min average); the 6.45 deg angle itself: "Birur Halacha YD 262" as cited - that book is R. B. Zilber's, not R. Tukachinsky's, attribution unclear | Bein Hashmashot read earlier from the scan; angle not found |
 | tzeit18, tzeit18Sun | 18 min / 4.6565 deg | Bein Hashmashot pp.71-72 (R. Shmuel Salant); Derived: equinoxDepression(18) | read earlier from the scan; degree derived |
-| beinHashmashotYereim | 2.992 deg above | Sefer Yereim (bein hashmashot before sunset); Derived: equinoxDepression(-18) | Yereim text located (bein hashmashot passages, siman not pinned); degree derived |
+| beinHashmashotYereim | 2.992 deg above | Sefer Yereim 274 (bein hashmashot before sunset); Biur Halacha 261:2 (3/4 mil before it); Derived: equinoxDepression(-18) | verified in the text; degree derived |
 | tzeit40, tzeit45 | 40 / 45 min | Birur Zmanim 2 p.18 (Chazon Ish) | read earlier from the scan |
 | tzeit50 | 50 min | Igrot Moshe OC 4:62 ("50 minutes") | verified local seforim |
-| tzeit20, tzeit24, tzeit30 | fixed margins | community custom | not found (no single source) |
-| tzeit13p5z | 13.5 seasonal min | Kitzur Shulchan Aruch Yalkut Yosef (OC volume) | verified local seforim (statement found; siman not pinned) |
+| tzeit20, tzeit30 | 20 min; until about 30 min for the stringent | Kitzur Shulchan Aruch Yalkut Yosef OC 293:2 (end of Shabbat) | verified in the text |
+| tzeit24 | fixed margin | community custom | not found (no single source) |
+| tzeit13p5z | 13.5 seasonal min | Kitzur Shulchan Aruch Yalkut Yosef OC 293:2 | verified in the text |
 | misheyakir (11.5 / 11 / 10.2 / 10.5 deg) | angles | Berachot 9b; SA OC 18:3, 30:1, 58:1 (criterion only); angles 11.5 (= 52 min in Jerusalem), 11, 10.2: R. Y. Goldstein, shulchanaruchharav.com "What time in the morning may one begin to don Tefillin" fn. 16, citing Kovetz Otzros Yerushalayim (NOT VERIFIED, issue/page not located); 10.5: none | criterion verified local seforim; 11.5 / 11 / 10.2 secondary only (article opened 2026-11-26; Otzros Yerushalayim not opened, no posek named for 11 / 10.2); 10.5 modelling choice, not found |
-| misheyakir7p65 | 7.65 deg | Igrot Moshe OC 4:6 (40 min found; 35 not matched); Derived: depth about 36 min before sunrise | partly verified local seforim; degree derived |
+| misheyakir7p65 | 7.65 deg | Igrot Moshe OC 4:6 (about 35, perhaps 40 minutes before sunrise); Derived: about 36 min before sunrise in New York at the equinox, about 32 in Jerusalem | verified in the text; degree derived |
 | misheyakir12p85 | 12.85 deg | Birur Halacha (Zilber) OC 18 | not found |
 | misheyakir66 | 66 min | Pri Megadim, Eshel Avraham 58:2 | siman located, statement not confirmed |
 | misheyakir60 | 60 min | Rav Henkin, Teshuvot Ivra 3 | not found |

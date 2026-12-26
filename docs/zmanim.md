@@ -24,6 +24,7 @@ The first light of morning, by the longer measure of the time from dawn to sunri
 
 - Pesachim 94a (from dawn to sunrise five mil, in Rabbi Yochanan's statement; four mil according to Rabbi Yehuda)
 - Shulchan Aruch OC 459:2; Mishna Berura 459:15 (a mil = 18 minutes; 5 mil = 90 minutes)
+- Igrot Moshe OC 4:6 (an hour and a half from dawn to sunrise, at 22.5 minutes a mil)
 - Biur HaGra OC 261:2 (citing Rambam and Ibn Ezra: twilight is 20 degrees)
 - Astronomy: in Jerusalem at the equinox the sun is 19.8 degrees below the horizon about 90 minutes before sunrise
 - Birur Zmanim vol 1 p.66 (90 min is about 19.75 deg)
@@ -261,6 +262,7 @@ The middle of the day: the moment the sun is at its highest point, halfway betwe
 
 **Sources:**
 
+- Pesachim 12b with Rashi (the sun in the middle of the sky, above every head); Pesachim 94a
 - Mishna Berachot 4:1 (the morning prayer until midday)
 - Shulchan Aruch OC 89:1 (after four hours until midday one still has reward for prayer)
 - Astronomy: the sun's transit of the meridian (NREL SPA)
@@ -416,6 +418,7 @@ Shabbat candle lighting, 40 minutes before sunset. The number of minutes follows
 
 - Shulchan Aruch OC 261:2 (adding from the weekday to Shabbat)
 - Shulchan Aruch OC 263 (lighting the Shabbat candles)
+- Kitzur Shulchan Aruch Yalkut Yosef OC 263:47 (brings 40 minutes in Jerusalem from Rabbi Tukachinsky's calendar, and disagrees)
 
 <a id="candles30"></a>
 
@@ -449,6 +452,7 @@ Shabbat candle lighting, 20 minutes before sunset. The number of minutes follows
 
 - Shulchan Aruch OC 261:2 (adding from the weekday to Shabbat)
 - Shulchan Aruch OC 263 (lighting the Shabbat candles)
+- Kitzur Shulchan Aruch Yalkut Yosef OC 263:47 (about 20 minutes before sunset, the Sephardi custom in Jerusalem too)
 
 <a id="candles18"></a>
 
@@ -482,6 +486,7 @@ The same 72 minutes as seasonal minutes: sunset plus a tenth of the day from sun
 
 **Sources:**
 
+- Kitzur Shulchan Aruch Yalkut Yosef OC 293:2 (Rabbeinu Tam: 72 minutes in seasonal hours)
 - Tosafot Shabbat 35a
 - Shulchan Aruch OC 261:2 with Rema
 
@@ -507,6 +512,7 @@ Four mil after sunset at 22.5 minutes a mil, as 90 fixed minutes.
 
 - Tosafot Shabbat 35a
 - Shulchan Aruch OC 261:2
+- Igrot Moshe OC 4:6 (a mil of 22.5 minutes)
 - Igrot Moshe OC 4:62
 - Birur Zmanim vol 2 p.33-35 (mil of 18 (Gra), 22.5 (most Rishonim), 24 (Rambam))
 - Bein Hashmashot (R. Y. M. Tukachinsky) p.18-19 (three views of a mil: 18, 22.5, 24 min)
@@ -796,6 +802,7 @@ Dawn four mil before sunrise, counted in seasonal minutes: a tenth of the sunris
 
 **Sources:**
 
+- Yalkut Yosef OC 89:12 (always 72 seasonal minutes before sunrise)
 - Pesachim 94a (four mil according to Rabbi Yehuda)
 - Shulchan Aruch OC 459:2; Mishna Berura 459:15 (a mil = 18 minutes)
 - Shulchan Aruch OC 58:1 (hours of the day are a twelfth of the day, longer or shorter by season); here the minutes of dawn are counted the same way
@@ -910,7 +917,7 @@ Three quarters of a mil after sunset at 24 minutes a mil, measured by the sun's 
 
 **Sources:**
 
-- Community custom (a fixed margin after sunset; no single published source)
+- Kitzur Shulchan Aruch Yalkut Yosef OC 293:2 (Shabbat ends about 20 minutes after sunset)
 - Shabbat 34b (twilight is three quarters of a mil, Rabba in the name of Shmuel)
 
 <a id="tzeit645"></a>
@@ -944,7 +951,7 @@ Nightfall by Rav Yechiel Michel Tucazinsky's calculation: the sun 6.45 degrees b
 
 **Sources:**
 
-- Community custom (a fixed margin after sunset; no single published source)
+- Kitzur Shulchan Aruch Yalkut Yosef OC 293:2 (the stringent add until about half an hour after sunset)
 - Shabbat 34b (twilight is three quarters of a mil, Rabba in the name of Shmuel)
 
 <a id="tzeit40"></a>
@@ -955,6 +962,7 @@ Nightfall by Rav Yechiel Michel Tucazinsky's calculation: the sun 6.45 degrees b
 
 **Sources:**
 
+- Moadim U'Zmanim vol. 4 (the Chazon Ish took care to wait 40 minutes after sunset)
 - Community custom (a fixed margin after sunset; no single published source)
 - Shabbat 34b (twilight is three quarters of a mil, Rabba in the name of Shmuel)
 - Birur Zmanim vol 2 p.18 (Chazon Ish: Yom Kippur ends 40 min, Shabbat 45, a brit 35)
@@ -990,7 +998,7 @@ Three quarters of a mil after sunset in seasonal minutes, as ruled by Rav Ovadia
 
 **Sources:**
 
-- Kitzur Yalkut Yosef OC, Hilchot Shabbat (nightfall 13.5 seasonal minutes after the visible sunset)
+- Kitzur Shulchan Aruch Yalkut Yosef OC 293:2 (13.5 minutes in seasonal hours)
 - Shabbat 34b
 
 <a id="beinHashmashotYereim"></a>
@@ -1001,9 +1009,8 @@ By the Yereim, bein hashmashot begins three quarters of a mil (18 minutes, at 24
 
 **Sources:**
 
-- Sefer Yereim (Rabbi Eliezer of Metz): bein hashmashot is the 3/4 mil before sunset
+- Sefer Yereim 274 (bein hashmashot is before sunset); Biur Halacha 261:2 (three quarters of a mil before sunset begins)
 - Shabbat 34b (bein hashmashot is three quarters of a mil)
-- , Zmanei HaHalacha Lema'aseh p. 11 (the degree-based Yereim calculation)
 - Bein Hashmashot (R. Y. M. Tukachinsky) p.33 (Yereim: bein hashmashot is before sunset)
 - Birur Zmanim vol 2 pp.228-231 (the Yereim view and those strict for it)
 
@@ -1193,13 +1200,11 @@ Until fifteen full days (24 hours each) after the molad, the view of the Shulcha
 
 ## Misheyakir (7.65 deg)
 
-The sun 7.65 deg below the true horizon: a lenient misheyakir, for a time of need.
+The sun 7.65 deg below the true horizon: about 36 minutes before sunrise in New York at the equinox, about 32 in Jerusalem. After the 35 to 40 minutes of Igrot Moshe.
 
 **Sources:**
 
-- Igrot Moshe
-- , Zmanei Yisrael p. 117
-- Lakewood custom
+- Igrot Moshe OC 4:6 (about 35, perhaps 40 minutes before sunrise)
 
 <a id="misheyakir12p85"></a>
 
@@ -1482,7 +1487,7 @@ The later of half a temporal hour after chatzot (of a day from dawn at 16.05 deg
 
 **Sources:**
 
-- Ben Ish Chai year 1, Vayakhel (plag and dawn discussed there - located in the text; the day ending at the Geonim's nightfall not confirmed); Or LeTzion vol. 2 p.147; Ma'amar Mordechai vol. 4 siman 12 - not opened
+- Ben Ish Chai year 1, Vayakhel 8; Or LeTzion vol. 2 ch. 15 note 6 (an hour and a quarter before nightfall); Ma'amar Mordechai vol. 4 siman 12 (not opened)
 
 <a id="chatzotFixedLocal"></a>
 
